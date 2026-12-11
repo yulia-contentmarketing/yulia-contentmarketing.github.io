@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Кейс AQUABLAST: два рынка, рост подписчиков ×8,8 без таргета, 87 заявок от трёх роликов.">
+<meta property="og:title" content="Кейс AQUABLAST · Юлия, контент-маркетолог">
+<meta property="og:description" content="Кейс AQUABLAST: два рынка, рост подписчиков ×8,8 без таргета, 87 заявок от трёх роликов.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Кейс AQUABLAST · Юлия, контент-маркетолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h2{font:800 clamp(30px,3.6vw,48px)/1.05 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  section{padding:90px 0 0}
+  .note{font-size:12px;color:#6c716e}
+  .todo{color:#5d625f}
+
+  .play{width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:16px solid #0b0c0c;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .media{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px;border:1px solid var(--line)}
+  .media small{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75)}
+  .views{position:absolute;top:12px;left:12px;font:700 12px Montserrat,sans-serif;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .views b{color:var(--acc)}
+
+  /* шапка */
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover,nav .links a.on{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+
+  /* первый экран кейса */
+  .top{position:relative;padding:130px 0 0;overflow:hidden;
+    background:radial-gradient(ellipse 60% 70% at 70% 30%,#2a2f33 0%,#121415 50%,#0b0c0c 80%)}
+  .top .ghost{position:absolute;top:60px;right:-2vw;font:900 clamp(140px,26vw,420px)/.8 Montserrat,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.05);pointer-events:none}
+  .crumbs{font-size:13px;color:var(--mute)}
+  .crumbs a:hover{color:var(--acc)}
+  .topgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;margin-top:26px;position:relative}
+  .top h1{font:900 clamp(56px,8vw,120px)/.9 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+  .top .niche{font:700 18px Montserrat,sans-serif;color:var(--mute);margin-top:14px;text-transform:uppercase;letter-spacing:.12em}
+  .top .lead{max-width:560px;margin-top:22px;font-size:18px;line-height:1.42;color:#c3c7c3}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+  .tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px}
+  .tags span:first-child{border-color:var(--acc);color:var(--acc)}
+  .main-res{padding:28px;position:relative}
+  .main-res b{display:block;font:900 92px/1 Montserrat,sans-serif;color:var(--acc)}
+  .main-res span:not(.hand){font:700 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .main-res .hand{position:absolute;top:-38px;right:8px;transform:rotate(-5deg)}
+  .hero-video{aspect-ratio:16/9;margin-top:50px;background:linear-gradient(135deg,#4a5662,#1d2329 55%,#0f1215)}
+
+  /* цифры */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .stat{padding:22px 22px 20px}
+  .stat b{display:block;font:800 40px Montserrat,sans-serif}
+  .stat b.acc{color:var(--acc)}
+  .stat span{font-size:14px;color:var(--mute)}
+
+  /* задача и решение */
+  .task{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}
+  .task p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .steps{display:grid;gap:14px}
+  .step{padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+  .step i{font:900 30px Montserrat,sans-serif;font-style:normal;color:var(--acc);line-height:1}
+  .step h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .step p{color:#b9bdb9;margin-top:6px;line-height:1.4;font-size:15px}
+
+  /* рилсы */
+  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .reel{aspect-ratio:9/16}
+  .pair{display:grid;grid-template-columns:300px 140px 1fr;align-items:center;gap:10px;margin-top:40px}
+  .pair .arrow{text-align:center}
+  .pair .arrow svg{width:120px;height:60px}
+  .review{padding:22px;max-width:440px}
+  .review .bubble{background:#1f2322;border-radius:16px 16px 16px 4px;padding:12px 14px;margin-bottom:10px;width:fit-content}
+  .review .bubble.me{background:color-mix(in srgb,var(--acc) 22%,#1f2322);border-radius:16px 16px 4px 16px;margin-left:auto}
+  .review .line{height:9px;border-radius:5px;background:#3a3f3d;margin:6px 0}
+  .review .who{font:700 13px Montserrat,sans-serif;color:var(--mute);margin-bottom:12px}
+
+  /* стили монтажа */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+  .tabs button{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+  .tabs button.on{background:var(--acc);border-color:var(--acc);color:#0b0c0c}
+  .style-body{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;margin-top:24px;align-items:start}
+  .style-body .desc{padding:24px}
+  .style-body .desc h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .style-body .desc p{color:#b9bdb9;line-height:1.42;margin-top:10px}
+  .style-body .desc ul{list-style:none;margin-top:16px}
+  .style-body .desc li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+  .style-body .desc li::before{content:"✦ ";color:var(--acc)}
+  .style-reels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+
+  /* горизонтальные */
+  .hgrid{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:34px}
+  .hgrid .side{display:grid;gap:14px}
+  .hv{aspect-ratio:16/9}
+
+  /* результат */
+  .result{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .table{padding:10px 24px}
+  .row{display:grid;grid-template-columns:1.4fr .8fr auto .8fr;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .row:last-child{border-bottom:0}
+  .row .was{color:var(--mute);text-align:right}
+  .row.res{grid-template-columns:1fr auto}
+  .row .now{font:800 20px Montserrat,sans-serif;color:var(--acc)}
+  .row em{font-style:normal;color:var(--acc)}
+  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+  .shot-img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .shot-fig{margin:0}
+  .rec-wrap{position:relative}
+  .shot-fig .rec-tag{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.7);color:#fff;padding:5px 10px;border-radius:999px}
+  .shot-fig figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .shot{aspect-ratio:9/16;background:linear-gradient(180deg,#1a1d1c,#121414);display:grid;place-items:center;text-align:center;padding:16px}
+
+  /* призыв */
+  .cta-block{margin-top:110px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;
+    background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),var(--glass)}
+  .cta-block h2{margin:0}
+  .cta-block p{color:#b9bdb9;margin-top:12px;font-size:17px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:15px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  .next{position:relative;display:block;margin-top:90px;padding:70px 0;border-top:1px solid var(--line);overflow:hidden}
+  .next .ghost{font:900 clamp(80px,15vw,230px)/.8 Montserrat,sans-serif;letter-spacing:-.04em;color:rgba(255,255,255,.06);transition:color .3s}
+  .next:hover .ghost{color:color-mix(in srgb,var(--acc) 40%,transparent)}
+  .next .lbl{position:absolute;top:30px;left:0}
+  footer{padding:30px 0 50px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .topgrid,.task,.style-body,.hgrid,.result,.cta-block{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .reels{grid-template-columns:1fr 1fr}
+    .pair{grid-template-columns:1fr}
+    .pair .reel{max-width:280px}
+    .pair .arrow svg{transform:rotate(90deg)}
+    .main-res .hand{position:static;display:block;margin-bottom:6px}
+    .cta-block{padding:30px 22px}
+    section{padding-top:70px}
+  }
+
+  /* герой-видео: YouTube грузится только по клику */
+  .yt{cursor:pointer;background:#0f1110}
+  .yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:filter .3s}
+  .yt:hover img{filter:brightness(.95)}
+  .yt .play{position:relative;z-index:1;width:84px;height:84px;border:0;cursor:pointer}
+  .yt .play::after{border-left-width:24px;border-top-width:15px;border-bottom-width:15px;margin-left:6px}
+  .yt small{z-index:1}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* ролик и серия отзывов о нём */
+  .pair .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .pair .reel .views{z-index:1}
+  .rstack{display:grid;gap:14px;max-width:380px}
+  /* отзывы */
+  .rshot{display:block;max-width:100%;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .rwall{columns:3 280px;column-gap:14px;margin-top:34px}
+  .rwall figure{break-inside:avoid;margin:0 0 14px;padding:12px}
+  .rwall img{display:block;width:100%;border-radius:10px}
+  .rwall figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  /* aniima: форматы, площадки, система */
+  .formats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .fmt{padding:24px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
+  .fmt .reel{aspect-ratio:9/16}
+  .fmt h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .fmt p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .fmt .hit{display:inline-block;margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--acc)}
+  .platforms{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .platforms span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .rhythm div{padding:22px}
+  .rhythm b{display:block;font:800 26px Montserrat,sans-serif;color:var(--acc)}
+  .rhythm span{font-size:14px;color:#b9bdb9}
+  .system{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;margin-top:34px;padding:28px}
+  .system img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+  .system p{color:#b9bdb9;line-height:1.42}
+  .main-res small{display:block;font:700 15px Montserrat,sans-serif;color:var(--mute);margin-bottom:4px}
+  @media (max-width:900px){
+    .formats,.system{grid-template-columns:1fr}
+    .rhythm{grid-template-columns:1fr}
+    .fmt{grid-template-columns:110px 1fr}
+  }
+
+  /* v2: иконки площадок, задачи, работа, база, форматы, доказательство */
+  .plat{display:flex;gap:10px;flex-wrap:wrap}
+  .plat span{width:46px;height:46px;border-radius:13px;background:rgba(255,255,255,.06);border:1px solid var(--line);display:grid;place-items:center}
+  .plat i{width:22px;height:22px;background:var(--fg);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+  .stat .plat{margin-bottom:12px;display:grid;grid-template-columns:repeat(3,34px);gap:8px}
+  .stat .plat span{width:34px;height:34px;border-radius:10px}
+  .stat .plat i{width:16px;height:16px}
+  .ask{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  .ask p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .spec{margin-top:24px;padding:22px 24px;border-left:3px solid var(--acc)}
+  .spec b{display:block;font:800 13px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+  .spec p{color:#c3c7c3;line-height:1.42}
+  .goals{display:grid;gap:14px}
+  .goal{padding:22px 24px}
+  .goal h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .goal p{color:#b9bdb9;margin-top:8px;line-height:1.4;font-size:15px}
+  .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px;margin-top:34px}
+  .db{display:grid;grid-template-columns:1.45fr .55fr;gap:14px;margin-top:34px;align-items:start}
+  .db img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .db .txt{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:26px}
+  .db .txt p{color:#c3c7c3;line-height:1.45}
+  .fmt-media{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .fmt-media .media{aspect-ratio:9/16}
+  .fmt-media.car .media{aspect-ratio:3/4}
+  .fmt-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media .views{z-index:1;pointer-events:none}
+  .proof{display:grid;grid-template-columns:240px 240px 120px 1fr;gap:14px;align-items:center;margin-top:34px}
+  .proof .reel{aspect-ratio:9/16}
+  .proof .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .proof figure{margin:0}
+  .proof figure img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .proof figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .proof .arrow{text-align:center}
+  .proof .arrow svg{width:110px;height:56px}
+  @media (max-width:900px){
+    .ask,.db,.db .txt{grid-template-columns:1fr}
+    .proof{grid-template-columns:1fr 1fr}
+    .proof .arrow{grid-column:1/-1}
+    .proof .arrow svg{transform:rotate(90deg)}
+    .proof .rstack{grid-column:1/-1}
+    .fmt-media{grid-template-columns:1fr 1fr}
+  }
+  /* видео-отзывы клиентов */
+  .vrev{display:grid;grid-template-columns:280px 1fr 280px;gap:24px;align-items:center;margin-top:34px}
+  .vrev .reel{aspect-ratio:9/16;background:#000}
+  .vrev video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .vrev .views{z-index:1;pointer-events:none}
+  .vmid{display:grid;gap:12px;justify-items:center;text-align:center}
+  .vmid .rshot{max-width:420px}
+  @media (max-width:900px){
+    .vrev{grid-template-columns:1fr 1fr}
+    .vmid{grid-column:1/-1;order:3}
+  }
+  /* рекламные креативы */
+  .scope-note{margin-top:14px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:15px;max-width:640px}
+  .ads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:900px}
+  .ads .reel{aspect-ratio:9/16;background:#000}
+  .ads video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ads .tag{position:absolute;top:12px;left:12px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  @media (max-width:900px){ .ads{grid-template-columns:1fr 1fr} }
+  /* результат: крупные показатели и сравнение профиля */
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .kpi{padding:30px 28px}
+  .kpi b{display:block;font:900 clamp(32px,3.6vw,52px)/1 Montserrat,sans-serif;color:var(--acc);letter-spacing:-.02em;white-space:nowrap}
+  .kpi span{display:block;margin-top:12px;font-size:16px;color:#c3c7c3}
+  .compare{display:grid;grid-template-columns:minmax(0,300px) auto minmax(0,300px);justify-content:center;align-items:center;gap:30px;margin-top:40px}
+  .cmp-mid{text-align:center;display:grid;justify-items:center;gap:6px}
+  .cmp-mid b{font:900 56px/1 Montserrat,sans-serif;color:var(--acc)}
+  .cmp-mid svg{width:120px;height:40px}
+  @media (max-width:900px){
+    .kpis{grid-template-columns:1fr}
+    .compare{grid-template-columns:1fr 1fr;gap:14px}
+    .cmp-mid{grid-column:1/-1;order:-1}
+  }
+  /* AI-обработка: видео из фото и очистка фото до/после */
+  .ba{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);--p:50%;user-select:none}
+  .ba .layer{position:absolute;inset:0;display:grid;place-items:center}
+  .ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);transform:translateX(-1px);pointer-events:none}
+  .ba .handle::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--acc);color:#0b0c0c;display:grid;place-items:center;font:800 14px Montserrat,sans-serif}
+  .ba .btag{position:absolute;top:10px;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px;pointer-events:none}
+  .ba .btag.l{left:10px}.ba .btag.r{right:10px;color:var(--acc)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+  .ba .ph{font-size:12px;color:rgba(255,255,255,.6)}
+  /* карусель: листаемые слайды */
+  .cs{position:relative;margin-top:34px}
+  .cs-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none}
+  .cs-track::-webkit-scrollbar{display:none}
+  .cs-track{align-items:flex-start}
+  .cs-track img{flex:none;width:min(340px,78vw);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start;border:1px solid var(--line)}
+  .cs-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:50px;height:50px;border-radius:50%;
+    background:rgba(15,16,16,.75);border:1px solid var(--line);color:var(--fg);font:300 28px/1 Montserrat,sans-serif;backdrop-filter:blur(8px)}
+  .cs-btn:hover{color:var(--acc);border-color:var(--acc)}
+  .cs-btn.cs-prev{left:-14px}.cs-btn.cs-next{right:-14px}
+  .cs-count{margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--mute)}
+  .cs-count .hand{font-size:22px;margin-left:6px}
+  @media (max-width:900px){ .cs-btn{display:none} }
+  /* AI: карточки видео и очистки */
+  .ai-video,.ai-clean{padding:20px}
+  .ai-video .reel{aspect-ratio:9/16;background:#000}
+  .ai-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ai-video .tag{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .ai3 h3{font:800 18px Montserrat,sans-serif;text-transform:uppercase;margin-top:16px}
+  .ai-clean h3{margin-top:0}
+  .ai3 p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+
+  /* AI v4: узкая колонка с видео, справа два горизонтальных ползунка друг под другом */
+  .ai3{display:grid;grid-template-columns:.37fr .63fr;gap:14px;margin-top:34px;max-width:940px}
+  .ai3 .ai-video{display:flex;flex-direction:column;gap:16px;padding:20px}
+  .ai3 .ai-video .reel{order:-1}
+  .ai3 .ai-video h3{margin-top:0}
+  .ai3 .ai-txt .hand{display:block;margin-top:12px}
+  .ai3 .ba-grid{grid-template-columns:1fr}
+  .ai3 .ba-grid .ba{aspect-ratio:16/9}
+  @media (max-width:900px){
+    .ai3{grid-template-columns:1fr}
+    .ai3 .ai-video .reel{max-width:260px}
+  }
+  .todo-note{font-size:12px;color:#6c716e;margin-top:8px}
+  .ph-media{display:grid;place-items:center;color:rgba(255,255,255,.45);font-size:12px;text-align:center;background:rgba(255,255,255,.03)}
+  .res-cards{grid-template-columns:repeat(3,1fr);margin-top:14px}
+  .ads.five{grid-template-columns:repeat(5,1fr);max-width:none}
+  .ads-head{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start}
+  .ads-review .hand{display:block;margin-bottom:6px;font-size:20px}
+  .ads-review img{display:block;width:100%;border-radius:12px}
+  .ads-review img + img{margin-top:10px}
+  .ads .tag{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .scope-note{margin-top:10px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:15px;max-width:640px}
+  .cmp-title{margin:44px 0 0;text-align:center;font:800 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+  .cmp-title + .compare{margin-top:16px}
+  .hits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .hit .reel{position:relative}
+  .hit .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hit .views{z-index:1;pointer-events:none}
+  .hit img{display:block;width:100%;border-radius:12px;margin-top:10px}
+  .promo{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin-top:30px;align-items:start}
+  .promo .wide{aspect-ratio:16/9}
+  .promo-vids{display:grid;gap:14px}
+  .promo-rv{display:grid;gap:14px}
+  .promo-rv .hand{font-size:20px}
+  .promo-rv figure{margin:0;padding:12px}
+  .promo-rv img{display:block;width:100%;border-radius:10px}
+  .promo-rv figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  @media (max-width:900px){
+    .res-cards,.promo,.ads-head{grid-template-columns:1fr}
+    .ads.five{grid-template-columns:1fr 1fr}
+    .hits{grid-template-columns:1fr;max-width:320px;margin-left:auto;margin-right:auto}
+  }
+
+  .hl{position:relative;display:block}
+  .hl i{position:absolute;background:var(--acc);opacity:.55;mix-blend-mode:multiply;border-radius:3px;pointer-events:none}
+  .leads{display:block;margin-top:8px;font:700 14px Montserrat,sans-serif;color:var(--acc)}
+  .remont{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;margin-top:26px}
+  .remont .pair{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}
+  .remont figure{margin:0}
+  .remont img{display:block;width:100%;aspect-ratio:589/960;object-fit:cover;object-position:top;border-radius:12px}
+  .remont figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.35}
+  .remont .arr{font:900 28px Montserrat,sans-serif;color:var(--acc)}
+  @media (max-width:900px){.remont{grid-template-columns:1fr}}
+  .yt-pair .wide{aspect-ratio:16/9}
+  @media (max-width:900px){.yt-pair{grid-template-columns:1fr!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a href="shooting.html">Съёмка под ключ</a><a class="on" href="index.html#cases">Кейсы</a><a href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+  <div class="ghost">AQUABLAST</div>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> / <a href="index.html#cases">Кейсы</a> / AQUABLAST</div>
+    <div class="topgrid">
+      <div>
+        <h1>AQUABLAST</h1>
+        <div class="niche">Гидроабразивная очистка деталей</div>
+        <p class="lead">Производство установок для гидроабразивной очистки, или аквабластинга: альтернатива пескоструйной очистке, чаще всего для автомобильных деталей. Два рынка, СНГ и Европа, и два аккаунта: на русском и английском. Весь видеоконтент под ключ: YouTube, рилсы, рекламные креативы и промо-ролик.</p>
+        <div class="tags"><span>Видеоконтент под ключ</span><span>YouTube</span><span>Рилсы</span><span>Рекламные креативы</span><span>Промо-ролик</span><span>RU + EN</span></div>
+      </div>
+      <div class="main-res glass">
+        <span class="hand">главный результат ↓</span>
+        <b>×8,8</b>
+        <span>подписчиков в русскоязычном аккаунте без таргета: 325&nbsp;→&nbsp;2&nbsp;853</span>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:40px">
+      <div class="stat glass"><b class="acc">×19</b><span>просмотров за 30 дней в русскоязычном аккаунте без таргета: 21,7 тыс.&nbsp;→&nbsp;416,9 тыс.</span></div>
+      <div class="stat glass"><b>251 тыс.</b><span>просмотров у одной публикации, без таргета</span></div>
+      <div class="stat glass"><b>87 заявок</b><span>принесли три ролика без рекламы, из комментариев и директа</span></div>
+      <div class="stat glass"><b>×5,1</b><span>подписчиков в англоязычном аккаунте вместе с таргетом: 422&nbsp;→&nbsp;2&nbsp;144</span></div>
+      <div class="stat glass"><b>×38</b><span>просмотров за 30 дней в англоязычном аккаунте вместе с таргетом: 9,8 тыс.&nbsp;→&nbsp;377,9 тыс., на пике до 571 тыс.</span></div>
+      <div class="stat glass"><b>6 мес.</b><span>сотрудничества</span></div>
+    </div>
+    <p class="scope-note" style="margin-top:14px">Русскоязычный аккаунт рос без таргета, только за счёт контента. Таргет запускали на англоязычный аккаунт, рекламу настраивал другой специалист.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="ask">
+    <div>
+      <div class="kicker">Старт</div>
+      <h2>Запрос клиента</h2>
+      <p class="big">Закрыть комплексно весь контент: YouTube-ролики, рилсы, съёмки, рекламные креативы. Видео у компании уже были, но их производство отнимало у сотрудников слишком много времени: на один YouTube-ролик команда тратила около 21 рабочего часа. Нужен был специалист, который заберёт эти задачи на себя.</p>
+      <div class="spec glass">
+        <b>Специфика проекта</b>
+        <p>Два рынка, СНГ и Европа, поэтому контент нужен для двух аккаунтов: русскоязычного и англоязычного. Продукт технический: видео должно понятно объяснить, как работает гидроабразивная очистка, чем она отличается от пескоструйной и кому подойдёт. Аудитория разная: автосервисы, производства и частные реставраторы.</p>
+      </div>
+    </div>
+    <div>
+      <div class="kicker">Цели</div>
+      <h2>Задачи проекта</h2>
+      <div class="goals" style="margin-top:22px">
+        <div class="goal glass"><h3>Контент без нагрузки на команду</h3><p>Забрать у сотрудников производство видео: сценарии, съёмку и монтаж.</p></div>
+        <div class="goal glass"><h3>Два рынка</h3><p>Контент для русскоязычного и англоязычного аккаунтов, для СНГ и Европы.</p></div>
+        <div class="goal glass"><h3>Понятная технология</h3><p>Показать установки в работе: как проходит очистка, какие задачи она решает и кому что подойдёт.</p></div>
+        <div class="goal glass"><h3>Заявки из рекламы</h3><p>Креативы для таргета, которые цепляют в ленте и приводят заявки.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Процесс</div>
+    <h2>Работа над проектом</h2>
+    <div class="work">
+      <div class="step glass"><i>01</i><div><h3>Стратегия</h3><p>Что и для какого рынка снимать: контент для русскоязычного и англоязычного аккаунтов.</p></div></div>
+      <div class="step glass"><i>02</i><div><h3>Сценарии</h3><p>Тексты для спикеров полностью мои. Ролики строятся по маркетинговым моделям.</p></div></div>
+      <div class="step glass"><i>03</i><div><h3>Съёмка</h3><p>Установки в работе и спикеры в кадре: два спикера по разным направлениям, две отдельные съёмки.</p></div></div>
+      <div class="step glass"><i>04</i><div><h3>Монтаж</h3><p>YouTube-ролики, рилсы и рекламные креативы.</p></div></div>
+      <div class="step glass"><i>05</i><div><h3>Рекламные креативы</h3><p>Креативы для таргета: идея, съёмка и монтаж.</p></div></div>
+      <div class="step glass"><i>06</i><div><h3>Промо-ролик</h3><p>Полный ролик о технологии и установках для сайта и YouTube.</p></div></div>
+    </div>
+    <p class="scope-note">Стратегия, сценарии, съёмка и монтаж полностью на мне: оператор, сценарист и монтажёр в одном лице.</p>
+  </section>
+
+  <section>
+    <div class="kicker">Итоги</div>
+    <h2>Результат за 6 месяцев</h2>
+    <h3 class="cmp-title">Без рекламы: только контент</h3>
+    <div class="kpis">
+      <div class="kpi glass"><b>87</b><span>заявок из комментариев и директа всего от трёх роликов</span></div>
+      <div class="kpi glass"><b>×8,8</b><span>подписчиков в русскоязычном аккаунте: 325&nbsp;→&nbsp;2&nbsp;853</span></div>
+      <div class="kpi glass"><b>×19</b><span>просмотров за 30 дней в русскоязычном аккаунте: 21,7 тыс.&nbsp;→&nbsp;416,9 тыс.</span></div>
+    </div>
+    <h3 class="cmp-title">Контент вместе с таргетом</h3>
+    <div class="kpis">
+      <div class="kpi glass"><b>200–350</b><span>переходов на сайт в месяц по UTM-меткам</span></div>
+      <div class="kpi glass"><b>×5,1</b><span>подписчиков в англоязычном аккаунте: 422&nbsp;→&nbsp;2&nbsp;144</span></div>
+      <div class="kpi glass"><b>×38</b><span>просмотров за 30 дней в англоязычном аккаунте: 9,8 тыс.&nbsp;→&nbsp;377,9 тыс.</span></div>
+    </div>
+    <p class="scope-note">Русскоязычный аккаунт вырос только за счёт контента, без таргета. Рост англоязычного — результат контента и таргета вместе. Таргет настраивал другой специалист, я делала контент и креативы.</p>
+    <h3 class="cmp-title">Русскоязычный аккаунт · СНГ · без таргета</h3>
+    <div class="compare">
+      <figure class="shot-fig"><img class="shot-img" src="img/aquablast-profil-do.webp" alt="Русскоязычный профиль AQUABLAST до начала работы: 325 подписчиков"><figcaption>до начала работы: 325 подписчиков, 21,7 тыс. просмотров за 30 дней</figcaption></figure>
+      <div class="cmp-mid"><b>×8,8</b><span class="hand">рост подписчиков</span><svg viewBox="0 0 120 40"><path d="M6 20 C 40 6, 80 34, 112 18 M 100 10 L 113 18 L 101 28" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <figure class="shot-fig"><img class="shot-img" src="img/aquablast-profil-2026.webp" alt="Русскоязычный профиль AQUABLAST сейчас: 2 853 подписчика"><figcaption>сейчас: 2&nbsp;853 подписчика, 416,9 тыс. просмотров за 30 дней</figcaption></figure>
+    </div>
+    <h3 class="cmp-title">Англоязычный аккаунт · Европа · с таргетом</h3>
+    <div class="compare">
+      <figure class="shot-fig"><img class="shot-img" src="img/aquablast-en-profil-do.webp" alt="Англоязычный профиль AQUABLAST до начала работы: 422 подписчика"><figcaption>до начала работы: 422 подписчика, 9,8 тыс. просмотров за 30 дней</figcaption></figure>
+      <div class="cmp-mid"><b>×5,1</b><span class="hand">рост подписчиков</span><svg viewBox="0 0 120 40"><path d="M6 20 C 40 6, 80 34, 112 18 M 100 10 L 113 18 L 101 28" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <figure class="shot-fig"><img class="shot-img" style="aspect-ratio:565/632;object-fit:cover;object-position:top" src="img/aquablast-en-profil-2026.webp" alt="Англоязычный профиль AQUABLAST сейчас: 2 144 подписчика"><figcaption>сейчас: 2&nbsp;144 подписчика, 377,9 тыс. просмотров за 30 дней (на пике до 571 тыс.)</figcaption></figure>
+    </div>
+    <div class="goals res-cards">
+      <div class="goal glass"><h3>Что сработало лучше всего</h3><p>Объяснение простым языком (что это, зачем и почему) и простая нарезка с очисткой деталей, где сразу виден результат. Эти форматы я сделала основой следующих партий, а клиент перенёс упор на рекламные креативы.</p></div>
+      <div class="goal glass"><h3>Промо-ролик в продажах</h3><p>Ролик размещён на сайте и YouTube, приводит переходы на сайт и отправляется клиентам, чтобы помочь им принять решение.</p></div>
+      <div class="goal glass"><h3>Время команды</h3><p>Сценарии, съёмка и монтаж теперь на мне, а не на сотрудниках компании.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Без таргета</div>
+    <h2>Рилсы, которые залетели</h2>
+    <p class="sub">Русскоязычный аккаунт, без рекламы. Только эти три ролика принесли 995 подписок и 87 заявок из комментариев и директа. Под каждым — статистика из Instagram.</p>
+    <div class="hits">
+      <div class="hit"><div class="media reel"><video src="video/aquablast-reel-1.mp4" controls playsinline preload="metadata"></video><span class="views"><b>251 тыс.</b> просмотров</span></div><img src="img/aquablast-reel-1-stat.webp" alt="Статистика рилса: 251 595 просмотров, 424 подписки"></div>
+      <div class="hit"><div class="media reel"><video src="video/aquablast-reel-3.mp4" controls playsinline preload="metadata"></video><span class="views"><b>215 тыс.</b> просмотров</span></div><img src="img/aquablast-reel-3-stat.webp" alt="Статистика рилса: 214 910 просмотров, 384 подписки"></div>
+      <div class="hit"><div class="media reel"><video src="video/aquablast-reel-2.mp4" controls playsinline preload="metadata"></video><span class="views"><b>137 тыс.</b> просмотров</span></div><img src="img/aquablast-reel-2-stat.webp" alt="Статистика рилса: 136 969 просмотров, 187 подписок"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Масштабирование</div>
+    <h2>Перезапуски и перемонтаж</h2>
+    <div class="remont">
+      <div>
+        <p class="sub" style="margin-top:0">Ролики, которые выстрелили и принесли результат, не уходили в архив. Я перерабатывала их и запускала снова и снова, и они продолжали приносить подписчиков и заявки.</p>
+        <div class="scope-note">Например, первая версия ролика про содоструй набрала 3&nbsp;119 просмотров и 10 подписок. Обновлённая версия — 251&nbsp;595 просмотров, 424 подписки и 18 заявок.</div>
+      </div>
+      <div class="pair">
+        <figure><img src="img/aquablast-soda-v1-stat.webp" alt="Первая версия ролика про содоструй: 3 119 просмотров" loading="lazy"><figcaption>первая версия: 3&nbsp;119 просмотров, 10 подписок</figcaption></figure>
+        <div class="arr">→</div>
+        <figure><img src="img/aquablast-soda-v2-stat.webp" alt="После перемонтажа: 251 595 просмотров" loading="lazy"><figcaption>после перемонтажа: 251&nbsp;595 просмотров, 424 подписки, 18 заявок</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Формат</div>
+    <h2>Цепляет в ленте и показывает результат</h2>
+    <p class="sub">Для этой ниши подобран формат, который останавливает внимание, пока человек листает ленту, и при этом показывает результат очистки самих деталей. Формат работает на обоих рынках: ролики выходили и на русском, и на английском. Ниже — примеры из англоязычного аккаунта.</p>
+    <div class="hits">
+      <div class="hit"><div class="media reel"><video src="video/aquablast-en-1.mp4" controls playsinline preload="metadata"></video></div></div>
+      <div class="hit"><div class="media reel"><video src="video/aquablast-en-2.mp4" controls playsinline preload="metadata"></video></div></div>
+      <div class="hit"><div class="media reel"><video src="video/aquablast-en-3.mp4" controls playsinline preload="metadata"></video></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Таргет</div>
+    <h2>Рекламные креативы</h2>
+    <div class="ads-head">
+      <div>
+        <p class="sub">Почему в кейсе есть результаты таргета. Результат рекламы — работа двух людей в двух зонах:</p>
+        <div class="goals" style="margin-top:18px">
+          <div class="goal glass"><h3>01 Настройка рекламы</h3><p>Кому и как показывать рекламу. Этим занимался другой специалист.</p></div>
+          <div class="goal glass"><h3>02 Креатив</h3><p>Что именно увидит человек и захочет ли оставить заявку. Идея, съёмка и монтаж креативов — мои.</p></div>
+        </div>
+        <p class="scope-note" style="margin-top:14px">Поэтому результат рекламы — отчасти и результат креативов. Клиент отметил это сам: новый маркетолог «подшаманил», но и «новые креосы как бы решают сильно».</p>
+        <div class="kpis" style="grid-template-columns:repeat(2,1fr);margin-top:18px">
+          <div class="kpi glass"><b>31</b><span>заявка с таргета за один день: обычно столько приходило за <span style="white-space:nowrap;display:inline;margin:0">5–6 дней</span></span></div>
+          <div class="kpi glass"><b>Дешевле</b><span>слова клиента: «пошло заявок просто валом и дешевые», скрин ниже ↓</span></div>
+        </div>
+      </div>
+      <div class="ads-review"><span class="hand">что написал клиент ↓</span><img src="img/reviews/aquablast-otzyv-4.webp" alt="Отзыв клиента: 31 заявка за день с новых креативов"><img src="img/reviews/aquablast-otzyv-5.webp" alt="Отзыв клиента: о количестве и цене заявок"><img src="img/reviews/aquablast-otzyv-2.webp" alt="Отзыв клиента: креативы сильно подняли количество заявок"></div>
+    </div>
+    <div class="ads five">
+      <div class="media reel"><video src="video/aquablast-ad-1.mp4" controls playsinline preload="metadata"></video></div>
+      <div class="media reel"><video src="video/aquablast-ad-2.mp4" controls playsinline preload="metadata"></video></div>
+      <div class="media reel"><video src="video/aquablast-ad-3.mp4" controls playsinline preload="metadata"></video></div>
+      <div class="media reel"><video src="video/aquablast-ad-4.mp4" controls playsinline preload="metadata"></video></div>
+      <div class="media reel"><video src="video/aquablast-ad-5.mp4" controls playsinline preload="metadata"></video></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Промо</div>
+    <h2>Промо-ролик</h2>
+    <p class="sub">Полный ролик об AQUABLAST: что такое гидроабразивная очистка, где она применяется, как работает, какие есть установки, какие задачи решает и кому что подойдёт. Размещён на сайте и YouTube, приводит переходы на сайт и отправляется клиентам на этапе принятия решения. Есть две версии: на русском и английском.</p>
+    <div class="promo">
+      <div class="promo-vids">
+        <div class="media wide yt" data-id="8CTVKyzhJT8"><img src="https://i.ytimg.com/vi/8CTVKyzhJT8/maxresdefault.jpg" alt="Промо-ролик AQUABLAST"><button class="play" aria-label="Смотреть видео"></button><small>русская версия · YouTube</small></div>
+        <div class="media wide yt" data-id="7hpnnB0x0sw"><img src="https://i.ytimg.com/vi/7hpnnB0x0sw/maxresdefault.jpg" alt="Промо-ролик AQUABLAST на английском"><button class="play" aria-label="Смотреть видео"></button><small>английская версия · YouTube</small></div>
+      </div>
+      <div class="promo-rv">
+        <span class="hand">реакция на ролик ↓</span>
+        <figure class="glass"><img src="img/reviews/aquablast-otzyv-8.webp" alt="Отзыв: видно, что у компании серьёзный подход"></figure>
+        <figure class="glass"><img src="img/reviews/aquablast-otzyv-7.webp" style="max-width:209px" alt="Отзыв: видос топ, говорящая голова красава"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">YouTube</div>
+    <h2>Новый ролик на YouTube</h2>
+    <p class="sub">Две версии: на русском для СНГ и на английском для Европы.</p>
+    <div class="yt-pair" style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px">
+        <div class="media wide yt" data-id="XADkC-eTvn4"><img src="https://i.ytimg.com/vi/XADkC-eTvn4/maxresdefault.jpg" alt="Новый YouTube-ролик AQUABLAST"><button class="play" aria-label="Смотреть видео"></button><small>русская версия · YouTube</small></div>
+        <div class="media wide yt" data-id="Aq1HoP5fsIo"><img src="https://i.ytimg.com/vi/Aq1HoP5fsIo/maxresdefault.jpg" alt="Новый YouTube-ролик AQUABLAST на английском"><button class="play" aria-label="Смотреть видео"></button><small>английская версия · YouTube</small></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Отзывы</div>
+    <h2>Что говорит клиент</h2>
+    <div class="rwall">
+      <figure class="glass"><img src="img/reviews/aquablast-otzyv-1.webp" style="max-width:264px" alt="Отзыв о роликах"><figcaption>о роликах: «всё по маркетинговым моделям»</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/aquablast-otzyv-3.webp" style="max-width:258px" alt="О новом формате ролика"><figcaption>о новом формате ролика</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/aquablast-otzyv-6.webp" style="max-width:289px" alt="О промо-ролике"><figcaption>о промо-ролике</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/aquablast-otzyv-9.webp" style="max-width:118px" alt="Короткая реакция на ролик"><figcaption>короткая реакция на ролик</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="cta-block glass">
+    <div>
+      <h2>Хотите так же?</h2>
+      <p>Расскажите о своём проекте: разберём задачу и предложу, с чего начать.</p>
+    </div>
+    <div class="btns"><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn s" href="services.html">Все услуги</a></div>
+  </div>
+
+  <a class="next" href="case-aniima.html">
+    <span class="lbl kicker">Следующий кейс →</span>
+    <div class="ghost">ANIIMA</div>
+  </a>
+
+  <footer><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></footer>
+</main>
+
+<script>
+  // YouTube: с локального файла плеер не встраивается (ошибка 153), поэтому открываем ролик на YouTube
+  if (location.protocol === 'file:') document.querySelectorAll('.yt[data-id]').forEach(el => el.addEventListener('click', e => {
+    e.stopImmediatePropagation(); window.open('https://www.youtube.com/watch?v=' + el.dataset.id, '_blank');
+  }, true));
+  // YouTube: вместо тяжёлого плеера показываем обложку, плеер подгружаем по клику
+  document.querySelectorAll(".yt").forEach(el => el.addEventListener("click", () => {
+    el.innerHTML = '<iframe src="https://www.youtube.com/embed/' + el.dataset.id + '?autoplay=1&rel=0&playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }, { once: true }));
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

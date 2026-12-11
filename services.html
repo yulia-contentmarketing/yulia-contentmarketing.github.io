@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ведение соцсетей под ключ, пакеты Reels, брендовое видео и рекламные креативы. Как начинаем работу.">
+<meta property="og:title" content="Услуги · Юлия, контент-маркетолог">
+<meta property="og:description" content="Ведение соцсетей под ключ, пакеты Reels, брендовое видео и рекламные креативы. Как начинаем работу.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Услуги · Юлия, контент-маркетолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h2{font:800 clamp(30px,3.6vw,48px)/1.05 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  .sub{color:#b9bdb9;font-size:17px;line-height:1.42;max-width:640px;margin-top:14px}
+  section{padding:100px 0 0}
+  .note{font-size:12px;color:#6c716e}
+  .play{width:48px;height:48px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 8px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:14px solid #0b0c0c;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+  .media{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:14px;border:1px solid var(--line)}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:15px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em;display:inline-block}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover,nav .links a.on{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+
+  /* первый экран */
+  .top{position:relative;padding:150px 0 20px;overflow:hidden;
+    background:radial-gradient(ellipse 55% 70% at 70% 30%,#283029 0%,#121413 50%,#0b0c0c 80%)}
+  .top .ghost{position:absolute;top:70px;right:-2vw;font:900 clamp(110px,19vw,320px)/.8 Montserrat,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.05);pointer-events:none;white-space:nowrap}
+  .top h1{font:900 clamp(44px,6vw,92px)/.95 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin-top:14px;position:relative}
+  .top h1 span{color:var(--acc)}
+  .top .lead{font-size:19px;line-height:1.42;color:#c3c7c3;margin-top:22px;max-width:600px}
+  .jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+  .jump a{padding:9px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .jump a:hover{border-color:var(--acc);color:var(--acc)}
+  .jump a b{color:var(--acc);font-weight:700;margin-right:6px}
+
+  /* карточка услуги */
+  .svc{margin-top:28px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;position:relative;scroll-margin-top:30px}
+  .svc.main{border-color:color-mix(in srgb,var(--acc) 55%,transparent);
+    background:radial-gradient(ellipse 60% 80% at 0% 0%,color-mix(in srgb,var(--acc) 10%,transparent),transparent 60%),var(--glass)}
+  .badge{position:absolute;top:-14px;left:40px;background:var(--acc);color:#0b0c0c;font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:6px 14px;border-radius:999px}
+  .svc .num{font:900 16px Montserrat,sans-serif;color:var(--acc)}
+  .svc h3{font:900 clamp(28px,3vw,40px)/1 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  .svc .for{margin-top:18px;font-size:15px;color:var(--mute);line-height:1.4}
+  .svc .for b{color:var(--fg);font-weight:500}
+  .gain{margin-top:24px;padding-left:18px;border-left:3px solid var(--acc)}
+  .gain small{font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--acc)}
+  .gain p{font:700 21px/1.35 Montserrat,sans-serif;margin-top:8px}
+  .lbl{font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+  .chips li{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .chips.dim li{color:var(--mute)}
+  .chips li.acc-chip{border-color:var(--acc);color:var(--acc)}
+  .scope-note{margin-top:14px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:14px;line-height:1.4}
+  .mb-note{margin-top:10px;font-size:14px;color:#b9bdb9;line-height:1.4}
+  .block + .block{margin-top:26px}
+  .price{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .price span{font-size:15px;color:#b9bdb9}
+  .price span b{color:var(--fg);font-weight:500}
+  .why{font-size:15px;line-height:1.45;color:#c3c7c3}
+  .why .hand{display:block;margin-top:14px;font-size:24px}
+
+  /* пакеты и уровни монтажа */
+  .packs{display:flex;gap:8px}
+  .packs button{flex:1;padding:14px 0;border:1px solid var(--line);border-radius:14px;font:900 24px Montserrat,sans-serif}
+  .packs button small{display:block;font:600 11px Montserrat,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
+  .packs button.on{border-color:var(--acc);color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent)}
+  .levels{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .level{padding:14px 14px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.03)}
+  .level .media{aspect-ratio:4/5}
+  .level .anim{position:relative}
+  .level .anim video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+  .level .anim .switch{position:absolute;left:0;right:0;top:10px;display:flex;justify-content:center;gap:6px;z-index:2;pointer-events:none}
+  .level .anim .switch button{pointer-events:auto;width:28px;height:28px;padding:0;display:grid;place-items:center;border-radius:999px;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em;background:rgba(0,0,0,.6);color:#d5d8d5}
+  .level .anim .switch button.on{background:var(--acc);color:#0b0c0c}
+  .level h4{font:800 15px Montserrat,sans-serif;text-transform:uppercase;margin-top:14px;display:flex;justify-content:space-between;align-items:center}
+  .dots{display:inline-flex;gap:4px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:#3a3e3c}
+  .dots i.on{background:var(--acc)}
+  .lv-note{grid-column:1/-1;font-size:14px;color:#b9bdb9;line-height:1.4;margin-top:2px}
+  .level .excap{margin-top:10px;font:700 12px Montserrat,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);min-height:1em}
+  .level .lv{margin-top:12px;gap:6px}
+  .level .lv li{padding:5px 11px;font-size:12px;color:#c3c7c3}
+  .level p{font-size:14px;color:#b9bdb9;margin-top:8px;line-height:1.4}
+
+  /* примеры работ внутри карточки услуги */
+  .examples{grid-column:1/-1}
+  .ex-brand{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+  .ex-brand .side{display:grid;gap:14px}
+  .ex-brand .media{aspect-ratio:16/9}
+  .yt{cursor:pointer;background:#0f1110}
+  .yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:filter .3s}
+  .yt:hover img{filter:brightness(.95)}
+  .yt .play{position:relative;z-index:1}
+  .yt small{position:absolute;left:14px;bottom:12px;z-index:1;font-size:12px;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.8)}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .ex-ads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:820px}
+  .ex-ads .media{aspect-ratio:9/16;background:#000}
+  .ex-ads video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ex-ads .tag{z-index:1;pointer-events:none}
+  .media .tag{position:absolute;top:12px;left:12px;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .media small{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75)}
+  .ex-ads .res{margin-top:10px;font-size:13px;color:var(--mute)}
+  .ex-ads .res b{color:var(--acc);font-weight:600}
+
+  .reviews{display:grid;grid-template-columns:1fr;gap:10px;max-width:420px}
+  .rvimg{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+  .reviews{align-items:start}
+  .rv{aspect-ratio:3/4;border-radius:12px;border:1px dashed rgba(255,255,255,.15);display:grid;place-items:center;font-size:12px;color:#5d625f;text-align:center;padding:10px}
+
+  /* как начинаем */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+  .fstep{padding:24px;position:relative}
+  .fstep i{font:900 34px Montserrat,sans-serif;font-style:normal;color:var(--acc)}
+  .fstep h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;margin-top:12px}
+  .fstep p{font-size:14px;color:#b9bdb9;line-height:1.4;margin-top:8px}
+  .fstep.pay{border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+  .fstep.pay .hand{position:absolute;top:-34px;right:10px;font-size:22px;transform:rotate(-4deg)}
+
+  /* вопросы */
+  .faq{margin-top:30px;max-width:860px}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;padding:22px 0;font:700 18px Montserrat,sans-serif;display:flex;justify-content:space-between;gap:20px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--acc);font-size:26px;line-height:1;transition:transform .25s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 0 22px;color:#b9bdb9;line-height:1.45;max-width:720px}
+
+  .cta-block{margin-top:110px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;
+    background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),var(--glass)}
+  .cta-block h2{margin:0}
+  .cta-block p{color:#b9bdb9;margin-top:12px;font-size:17px}
+  footer{padding:60px 0 50px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  .notion{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;margin-top:14px;padding:28px}
+  .nshot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .nshot img{display:block;width:100%;height:auto}
+  .notion .hand{display:block;margin-bottom:10px}
+  .notion p{color:#b9bdb9;line-height:1.42}
+  @media (max-width:900px){.notion{grid-template-columns:1fr;padding:18px}}
+  @media (max-width:900px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .svc{grid-template-columns:1fr;padding:30px 22px;gap:26px}
+    .badge{left:22px}
+    .levels{grid-template-columns:1fr}
+    .ex-brand{grid-template-columns:1fr}
+    .ex-brand .side{grid-template-columns:1fr 1fr}
+    .ex-ads{grid-template-columns:1fr 1fr}
+    .level{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center}
+    .level h4{margin-top:0}
+    .flow{grid-template-columns:1fr 1fr}
+    .cta-block{grid-template-columns:1fr;padding:30px 22px}
+    section{padding-top:70px}
+  }
+  @media (max-width:560px){
+    .flow{grid-template-columns:1fr}
+    .fstep.pay{margin-top:30px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a href="shooting.html">Съёмка под ключ</a><a href="index.html#cases">Кейсы</a><a class="on" href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+  <div class="ghost">УСЛУГИ</div>
+  <div class="wrap">
+    <div class="kicker">Услуги</div>
+    <h1>Чем я могу <span>помочь</span></h1>
+    <p class="lead">Каждый формат решает свою задачу бизнеса: от заявок до доверия ещё до первой встречи. Выберите, что нужно вам, или напишите, и я подскажу.</p>
+    <div class="jump">
+      <a href="#full"><b>01</b>Ведение под ключ</a>
+      <a href="#reels"><b>02</b>Пакеты Reels</a>
+      <a href="#brand"><b>03</b>Брендовое видео</a>
+      <a href="#ads"><b>04</b>Рекламные креативы</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 01 -->
+  <article class="svc main glass" id="full">
+    <span class="badge">Основная услуга</span>
+    <div>
+      <div class="num">01</div>
+      <h3>Ведение под ключ</h3>
+      <p class="for"><b>Для кого:</b> бизнес, которому нужны соцсети, но нет времени разбираться и нанимать команду.</p>
+      <div class="gain"><small>Что вы получаете</small><p>Стабильный поток заявок и свободное время. Стратегия, съёмка и монтаж в одних руках: не нужно собирать команду и пересказывать задачу трём разным людям.</p></div>
+    </div>
+    <div>
+      <div class="block"><div class="lbl">Что входит</div>
+        <ul class="chips"><li>Стратегия</li><li>Контент-план в Notion</li><li>Сценарии</li><li>Съёмка</li><li>Монтаж</li><li>Публикация</li><li>Аналитика</li><li class="acc-chip">Банк контента</li></ul>
+        <p class="mb-note">Все фото и видео систематизированы по проектам. Материал остаётся у вас, и его можно использовать повторно сколько угодно.</p></div>
+      <div class="block"><div class="lbl">От чего зависит стоимость</div>
+        <ul class="chips dim"><li>Количество роликов в месяц</li><li>Количество выездов на съёмку</li><li>Количество сторис и каруселей</li><li>Нужны ли рекламные креативы</li></ul></div>
+      <div class="price"><span><b>от 2000 BYN</b> в месяц, точная стоимость после брифа</span><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Обсудить проект</a></div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="svc glass" id="reels">
+    <div>
+      <div class="num">02</div>
+      <h3>Пакеты Reels</h3>
+      <p class="for"><b>Для кого:</b> у вас уже есть SMM-специалист или вы ведёте соцсети сами, но не хватает видео.</p>
+      <div class="gain"><small>Что вы получаете</small><p>Охваты и узнаваемость. Видео на 1–2 месяца вперёд, без съёмок каждую неделю.</p></div>
+    </div>
+    <div>
+      <div class="block"><div class="lbl">Размер пакета</div>
+        <div class="packs" id="packs">
+          <button data-n="10" data-price="780">10<small>роликов</small></button>
+          <button class="on" data-n="15" data-price="1080">15<small>роликов</small></button>
+          <button data-n="20" data-price="1490">20<small>роликов</small></button>
+        </div></div>
+      <div class="block"><div class="lbl">Что входит</div>
+        <ul class="chips"><li>Идеи и сценарии</li><li>Съёмка за 1 выезд</li><li>Монтаж</li><li>Обложки</li></ul></div>
+      <div class="price"><span id="reelsPrice"><b>от 1080 BYN</b> за <span id="reelsN">15</span> роликов с простой склейкой. Сложнее монтаж — выше цена ↓</span><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Узнать стоимость</a></div>
+    </div>
+    <div class="levels">
+      <div class="level">
+        <div class="media anim"><video controls playsinline preload="none" poster="img/edit-simple-1.webp" src="video/edit-simple-1.mp4"></video><div class="switch"><button class="on" data-cap="Своя съёмка" data-src="video/edit-simple-1.mp4" data-poster="img/edit-simple-1.webp">1</button><button data-cap="Без съёмки: из готовых видео" data-src="video/edit-simple-3.mp4" data-poster="img/edit-simple-3.webp">2</button></div></div>
+        <div><h4>Простая склейка <span class="dots"><i class="on"></i><i></i><i></i></span></h4>
+        <p>Динамичная нарезка под музыку, текст на экране. Быстро и хорошо работает на охваты.</p><ul class="chips lv"><li>Своя съёмка</li><li>Без съёмки: из готовых видео</li></ul><p class="excap"></p></div>
+      </div>
+      <div class="level">
+        <div class="media anim"><video controls playsinline preload="none" poster="img/edit-talk-3.webp" src="video/edit-talk-3.mp4"></video><div class="switch"><button class="on" data-cap="Озвучка с субтитрами" data-src="video/edit-talk-3.mp4" data-poster="img/edit-talk-3.webp">1</button><button data-cap="Без съёмки: из готовых видео" data-src="video/aquablast-reel-3.mp4" data-poster="img/edit-talk-1.webp">2</button><button data-cap="Без съёмки: из готовых видео" data-src="video/zeus-creative-1.mp4" data-poster="img/edit-talk-2.webp">3</button></div></div>
+        <div><h4>Говорящая голова <span class="dots"><i class="on"></i><i class="on"></i><i></i></span></h4>
+        <p>Монтаж речи, вставки, субтитры и чистый звук. Вызывает доверие к эксперту.</p><ul class="chips lv"><li>Озвучка</li><li>Говорящая голова с субтитрами</li><li>Без съёмки: из готовых видео</li></ul><p class="excap"></p></div>
+      </div>
+      <div class="level">
+        <div class="media anim"><video controls playsinline preload="none" poster="img/edit-anim-1.webp" src="video/zeus-why-1.mp4"></video><div class="switch"><button class="on" data-cap="Лёгкая анимация" data-src="video/zeus-why-1.mp4" data-poster="img/edit-anim-1.webp">1</button><button data-cap="Полностью анимированный" data-src="video/edit-anim-2.mp4" data-poster="img/edit-anim-2.webp">2</button></div></div>
+        <div><h4>Анимационный <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></h4>
+        <p>Графика, AI-эффекты и сложные переходы. Выделяет в ленте сильнее всего.</p><ul class="chips lv"><li>Лёгкая анимация</li><li>Полностью анимированный</li></ul><p class="excap"></p></div>
+      </div>
+    </div>
+    <p class="lv-note">Внутри каждого уровня есть варианты. Чем больше ручной работы (подбор материалов, вставки по смыслу, анимация), тем больше времени и выше стоимость.</p>
+  </article>
+
+  <!-- 03 -->
+  <article class="svc glass" id="brand">
+    <div>
+      <div class="num">03</div>
+      <h3>Брендовое видео</h3>
+      <p class="for"><b>Для кого:</b> у вас сложный продукт, который не объяснить за 30 секунд, или вы работаете с крупными клиентами.</p>
+      <div class="gain"><small>Что вы получаете</small><p>Доверие ещё до первой встречи. Видео, которое годами работает на сайте, на YouTube и в переговорах.</p></div>
+    </div>
+    <div>
+      <div class="block why">
+        Расскажите о продукте подробно: то, что не помещается в рилс.<br><br>
+        Работали с крупным клиентом? Упакуем проект в видео-кейс, и вы будете показывать его следующим клиентам в красивом формате.
+        <span class="hand">горизонтальное видео 16:9</span>
+      </div>
+      <div class="block"><div class="lbl">Где работает</div>
+        <ul class="chips"><li>Сайт</li><li>YouTube</li><li>Презентации</li><li>Переговоры</li><li>Выставки</li></ul></div>
+      <div class="block"><div class="lbl">Как работает и что говорят</div>
+        <p class="for" style="margin:0 0 12px">Промо-ролик AQUABLAST стоит на сайте и YouTube: приводит переходы на сайт, а менеджеры отправляют его клиентам, когда те принимают решение о покупке.</p>
+        <div class="reviews"><img class="rvimg" src="img/reviews/aquablast-otzyv-8.webp" alt="Отзыв о промо-ролике: сразу видно серьёзный подход"><img class="rvimg" src="img/reviews/aquablast-otzyv-6.webp" alt="Отзыв о промо-ролике: классно, молодцы"><img class="rvimg" src="img/reviews/aquablast-otzyv-7.webp" style="max-width:300px" alt="Отзыв о промо-ролике: видос топ"></div></div>
+      <div class="price"><span><b>от 880 BYN</b> за ролик, точная стоимость после брифа</span><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Обсудить видео</a></div>
+    </div>
+    <div class="examples">
+      <div class="lbl">Примеры</div>
+      <div class="ex-brand">
+        <div class="media yt" data-id="8CTVKyzhJT8"><img src="https://i.ytimg.com/vi/8CTVKyzhJT8/maxresdefault.jpg" alt="Промо-ролик AQUABLAST, русская версия"><span class="play"></span><small>AQUABLAST · промо-ролик · YouTube</small></div>
+        <div class="side">
+          <div class="media yt" data-id="CkTkImWcCjA"><img src="https://i.ytimg.com/vi/CkTkImWcCjA/maxresdefault.jpg" alt="Горизонтальный ролик ANIIMA"><span class="play"></span><small>ANIIMA</small></div>
+          <div class="media yt" data-id="XADkC-eTvn4"><img src="https://i.ytimg.com/vi/XADkC-eTvn4/maxresdefault.jpg" alt="Ролик AQUABLAST «3 мифа»"><span class="play"></span><small>AQUABLAST · 3 мифа</small></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 04 -->
+  <article class="svc glass" id="ads">
+    <div>
+      <div class="num">04</div>
+      <h3>Рекламные креативы</h3>
+      <p class="for"><b>Для кого:</b> вы запускаете таргет или только планируете.</p>
+      <p class="scope-note">Я делаю только креативы: идея, съёмка и монтаж. Настройку и запуск таргета ведёт ваш специалист.</p>
+      <div class="gain"><small>Что вы получаете</small><p>Заявки дешевле. Тот же бюджет и та же аудитория, но реклама работает лучше.</p></div>
+      <p class="why" style="margin-top:22px">Качество креатива напрямую влияет на результат рекламы. Таргетолог настраивает, кому показать, а креатив решает, остановится ли человек и захочет ли написать.</p>
+    </div>
+    <div>
+      <div class="block"><div class="lbl">Что входит</div>
+        <ul class="chips"><li>Идеи под оффер</li><li>Съёмка</li><li>Монтаж</li><li>Несколько вариантов для теста</li></ul></div>
+      <div class="block"><div class="lbl">Отзывы о креативах</div>
+        <div class="reviews"><img class="rvimg" src="img/reviews/aquablast-otzyv-2.webp" alt="Отзыв AQUABLAST: креативы сильно подняли количество заявок"><img class="rvimg" src="img/reviews/aquablast-otzyv-4.webp" alt="Отзыв AQUABLAST: 31 заявка за день с новых креативов"><img class="rvimg" src="img/reviews/zeus-kreativy-1-short.webp" alt="Отзыв ZEUS AUTO: рекламные креативы хорошо работают"></div></div>
+      <div class="price"><span><b>от 650 BYN</b> за 5 креативов, варианты для теста считаются отдельно</span><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Узнать стоимость</a></div>
+    </div>
+    <div class="examples">
+      <div class="lbl">Примеры креативов</div>
+      <div class="ex-ads">
+        <div><div class="media"><video src="video/aniima-ad-2.mp4" autoplay muted loop playsinline controls preload="metadata"></video></div><div class="res">проект <b>ANIIMA</b></div></div>
+        <div><div class="media"><video src="video/zeus-ad-5.mp4" autoplay muted loop playsinline controls preload="metadata"></video></div><div class="res">проект <b>ZEUS AUTO</b></div></div>
+        <div><div class="media"><video src="video/aquablast-ad-5.mp4" autoplay muted loop playsinline controls preload="metadata"></video></div><div class="res">проект <b>AQUABLAST</b></div></div>
+      </div>
+    </div>
+  </article>
+
+  <section>
+    <div class="kicker">Старт</div>
+    <h2>Как начинаем работу</h2>
+    <div class="flow">
+      <div class="fstep glass"><i>01</i><h3>Заявка</h3><p>Пишете в Telegram пару слов о бизнесе и задаче.</p></div>
+      <div class="fstep glass"><i>02</i><h3>Бриф</h3><p>Созваниваемся, разбираем задачу. Предлагаю формат и называю стоимость.</p></div>
+      <div class="fstep glass pay"><span class="hand">бронь ваших дат</span><i>03</i><h3>Договор и предоплата</h3><p>Предоплата закрепляет за вами даты съёмок и моё время.</p></div>
+      <div class="fstep glass"><i>04</i><h3>Старт</h3><p>Стратегия, сценарии, съёмка. Вы видите статус каждой задачи в Notion.</p></div>
+    </div>
+    <div class="notion glass">
+      <a class="nshot" href="img/notion-aniima.webp" target="_blank"><img src="img/notion-aniima.webp" alt="Контент-план проекта ANIIMA в Notion" loading="lazy"></a>
+      <div>
+        <span class="hand">всё прозрачно</span>
+        <p>Контент-план в Notion: темы, рубрики и стадия каждого ролика. Вы в любой момент видите, что уже готово, что в работе и что выйдет дальше.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Вопросы</div>
+    <h2>Частые вопросы</h2>
+    <div class="faq">
+      <details open><summary>Сколько правок входит?</summary><p>Входит один круг правок: вы собираете все замечания в один список, и я вношу их разом. Сценарий согласуем ещё до съёмки, поэтому обычно этого хватает.</p></details>
+      <details><summary>Зачем предоплата?</summary><p>Она бронирует за вами даты съёмок и моё время. Без неё я не могу гарантировать, что съёмочный день будет свободен.</p></details>
+      <details><summary>Где проходит съёмка?</summary><p>На вашей локации: в офисе, салоне, на производстве. Свет, звук и камеру привожу с собой.</p></details>
+      <details><summary>Когда будут первые ролики?</summary><p>Сроки зависят от формата и объёма. Называю их на брифе и фиксирую в договоре.</p></details>
+      <details><summary>Работаете ли вы вне Минска?</summary><p>Основная работа в Минске. Другие города обсуждаем отдельно.</p></details>
+    </div>
+  </section>
+
+  <div class="cta-block glass">
+    <div>
+      <h2>Не знаете, что выбрать?</h2>
+      <p>Опишите задачу, и я подскажу, какой формат даст результат именно вам.</p>
+    </div>
+    <div class="btns"><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a></div>
+  </div>
+
+  <footer><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></footer>
+</main>
+
+<script>
+  // YouTube: с локального файла плеер не встраивается (ошибка 153), поэтому открываем ролик на YouTube
+  if (location.protocol === 'file:') document.querySelectorAll('.yt[data-id]').forEach(el => el.addEventListener('click', e => {
+    e.stopImmediatePropagation(); window.open('https://www.youtube.com/watch?v=' + el.dataset.id, '_blank');
+  }, true));
+  // пакет Reels: цена «от» меняется вместе с размером пакета (посчитано в калькуляторе, простая склейка)
+  document.querySelectorAll('#packs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#packs button').forEach(x => x.classList.toggle('on', x === b));
+    const p = document.querySelector('#reelsPrice b'), n = document.getElementById('reelsN');
+    if (p && b.dataset.price) p.textContent = 'от\u00A0' + b.dataset.price + '\u00A0BYN';
+    if (n) n.textContent = b.dataset.n;
+  });
+  // примеры монтажа: переключатель видео внутри карточки уровня
+  const cap = (box, b) => { const e = box.closest('.level').querySelector('.excap'); if (e) e.textContent = b.dataset.cap ? 'Пример: ' + b.dataset.cap.toLowerCase() : ''; };
+  document.querySelectorAll('.anim').forEach(box => { const b = box.querySelector('.switch button.on'); if (b) cap(box, b); });
+  document.querySelectorAll('.anim .switch button').forEach(b => b.onclick = () => {
+    const box = b.closest('.anim'), v = box.querySelector('video');
+    v.pause(); v.poster = b.dataset.poster; v.src = b.dataset.src; v.load();
+    box.querySelectorAll('.switch button').forEach(x => x.classList.toggle('on', x === b));
+    cap(box, b);
+  });
+  // YouTube: обложка, плеер подгружается по клику
+  document.querySelectorAll('.yt').forEach(el => el.addEventListener('click', () => {
+    el.innerHTML = '<iframe src="https://www.youtube.com/embed/' + el.dataset.id + '?autoplay=1&rel=0&playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }, { once: true }));
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

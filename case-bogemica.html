@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Кейс BOGEMICA: контент для японского рынка, AI-модели и локализация на японский.">
+<meta property="og:title" content="Кейс BOGEMICA · Юлия, контент-маркетолог">
+<meta property="og:description" content="Кейс BOGEMICA: контент для японского рынка, AI-модели и локализация на японский.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Кейс BOGEMICA · Юлия, контент-маркетолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h2{font:800 clamp(30px,3.6vw,48px)/1.05 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  section{padding:90px 0 0}
+  .note{font-size:12px;color:#6c716e}
+  .todo{color:#5d625f}
+
+  .play{width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:16px solid #0b0c0c;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .media{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px;border:1px solid var(--line)}
+  .media small{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75)}
+  .views{position:absolute;top:12px;left:12px;font:700 12px Montserrat,sans-serif;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .views b{color:var(--acc)}
+
+  /* шапка */
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover,nav .links a.on{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+
+  /* первый экран кейса */
+  .top{position:relative;padding:130px 0 0;overflow:hidden;
+    background:radial-gradient(ellipse 60% 70% at 70% 30%,#2a2f33 0%,#121415 50%,#0b0c0c 80%)}
+  .top .ghost{position:absolute;top:60px;right:-2vw;font:900 clamp(140px,26vw,420px)/.8 Montserrat,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.05);pointer-events:none}
+  .crumbs{font-size:13px;color:var(--mute)}
+  .crumbs a:hover{color:var(--acc)}
+  .topgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;margin-top:26px;position:relative}
+  .top h1{font:900 clamp(56px,8vw,120px)/.9 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+  .top .niche{font:700 18px Montserrat,sans-serif;color:var(--mute);margin-top:14px;text-transform:uppercase;letter-spacing:.12em}
+  .top .lead{max-width:560px;margin-top:22px;font-size:18px;line-height:1.42;color:#c3c7c3}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+  .tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px}
+  .tags span:first-child{border-color:var(--acc);color:var(--acc)}
+  .main-res{padding:28px;position:relative}
+  .main-res b{display:block;font:900 92px/1 Montserrat,sans-serif;color:var(--acc)}
+  .main-res span:not(.hand){font:700 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .main-res .hand{position:absolute;top:-38px;right:8px;transform:rotate(-5deg)}
+  .hero-video{aspect-ratio:16/9;margin-top:50px;background:linear-gradient(135deg,#4a5662,#1d2329 55%,#0f1215)}
+
+  /* цифры */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .stat{padding:22px 22px 20px}
+  .stat b{display:block;font:800 40px Montserrat,sans-serif}
+  .stat b.acc{color:var(--acc)}
+  .stat span{font-size:14px;color:var(--mute)}
+
+  /* задача и решение */
+  .task{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}
+  .task p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .steps{display:grid;gap:14px}
+  .step{padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+  .step i{font:900 30px Montserrat,sans-serif;font-style:normal;color:var(--acc);line-height:1}
+  .step h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .step p{color:#b9bdb9;margin-top:6px;line-height:1.4;font-size:15px}
+
+  /* рилсы */
+  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .reel{aspect-ratio:9/16}
+  .pair{display:grid;grid-template-columns:300px 140px 1fr;align-items:center;gap:10px;margin-top:40px}
+  .pair .arrow{text-align:center}
+  .pair .arrow svg{width:120px;height:60px}
+  .review{padding:22px;max-width:440px}
+  .review .bubble{background:#1f2322;border-radius:16px 16px 16px 4px;padding:12px 14px;margin-bottom:10px;width:fit-content}
+  .review .bubble.me{background:color-mix(in srgb,var(--acc) 22%,#1f2322);border-radius:16px 16px 4px 16px;margin-left:auto}
+  .review .line{height:9px;border-radius:5px;background:#3a3f3d;margin:6px 0}
+  .review .who{font:700 13px Montserrat,sans-serif;color:var(--mute);margin-bottom:12px}
+
+  /* стили монтажа */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+  .tabs button{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+  .tabs button.on{background:var(--acc);border-color:var(--acc);color:#0b0c0c}
+  .style-body{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;margin-top:24px;align-items:start}
+  .style-body .desc{padding:24px}
+  .style-body .desc h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .style-body .desc p{color:#b9bdb9;line-height:1.42;margin-top:10px}
+  .style-body .desc ul{list-style:none;margin-top:16px}
+  .style-body .desc li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+  .style-body .desc li::before{content:"✦ ";color:var(--acc)}
+  .style-reels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+
+  /* горизонтальные */
+  .hgrid{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:34px}
+  .hgrid .side{display:grid;gap:14px}
+  .hv{aspect-ratio:16/9}
+
+  /* результат */
+  .result{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .table{padding:10px 24px}
+  .row{display:grid;grid-template-columns:1.4fr .8fr auto .8fr;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .row:last-child{border-bottom:0}
+  .row .was{color:var(--mute);text-align:right}
+  .row.res{grid-template-columns:1fr auto}
+  .row .now{font:800 20px Montserrat,sans-serif;color:var(--acc)}
+  .row em{font-style:normal;color:var(--acc)}
+  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+  .shot-img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .shot-fig{margin:0}
+  .rec-wrap{position:relative}
+  .shot-fig .rec-tag{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.7);color:#fff;padding:5px 10px;border-radius:999px}
+  .shot-fig figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .shot{aspect-ratio:9/16;background:linear-gradient(180deg,#1a1d1c,#121414);display:grid;place-items:center;text-align:center;padding:16px}
+
+  /* призыв */
+  .cta-block{margin-top:110px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;
+    background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),var(--glass)}
+  .cta-block h2{margin:0}
+  .cta-block p{color:#b9bdb9;margin-top:12px;font-size:17px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:15px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  .next{position:relative;display:block;margin-top:90px;padding:70px 0;border-top:1px solid var(--line);overflow:hidden}
+  .next .ghost{font:900 clamp(80px,15vw,230px)/.8 Montserrat,sans-serif;letter-spacing:-.04em;color:rgba(255,255,255,.06);transition:color .3s}
+  .next:hover .ghost{color:color-mix(in srgb,var(--acc) 40%,transparent)}
+  .next .lbl{position:absolute;top:30px;left:0}
+  footer{padding:30px 0 50px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .topgrid,.task,.style-body,.hgrid,.result,.cta-block{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .reels{grid-template-columns:1fr 1fr}
+    .pair{grid-template-columns:1fr}
+    .pair .reel{max-width:280px}
+    .pair .arrow svg{transform:rotate(90deg)}
+    .main-res .hand{position:static;display:block;margin-bottom:6px}
+    .cta-block{padding:30px 22px}
+    section{padding-top:70px}
+  }
+
+  /* герой-видео: YouTube грузится только по клику */
+  .yt{cursor:pointer;background:#0f1110}
+  .yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:filter .3s}
+  .yt:hover img{filter:brightness(.95)}
+  .yt .play{position:relative;z-index:1;width:84px;height:84px;border:0;cursor:pointer}
+  .yt .play::after{border-left-width:24px;border-top-width:15px;border-bottom-width:15px;margin-left:6px}
+  .yt small{z-index:1}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* ролик и серия отзывов о нём */
+  .pair .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .pair .reel .views{z-index:1}
+  .rstack{display:grid;gap:14px;max-width:380px}
+  /* отзывы */
+  .rshot{display:block;max-width:100%;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .rwall{columns:3 280px;column-gap:14px;margin-top:34px}
+  .rwall figure{break-inside:avoid;margin:0 0 14px;padding:12px}
+  .rwall img{display:block;width:100%;border-radius:10px}
+  .rwall figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  /* aniima: форматы, площадки, система */
+  .formats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .fmt{padding:24px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
+  .fmt .reel{aspect-ratio:9/16}
+  .fmt h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .fmt p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .fmt .hit{display:inline-block;margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--acc)}
+  .platforms{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .platforms span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .rhythm div{padding:22px}
+  .rhythm b{display:block;font:800 26px Montserrat,sans-serif;color:var(--acc)}
+  .rhythm span{font-size:14px;color:#b9bdb9}
+  .system{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;margin-top:34px;padding:28px}
+  .system img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+  .system p{color:#b9bdb9;line-height:1.42}
+  .main-res small{display:block;font:700 15px Montserrat,sans-serif;color:var(--mute);margin-bottom:4px}
+  @media (max-width:900px){
+    .formats,.system{grid-template-columns:1fr}
+    .rhythm{grid-template-columns:1fr}
+    .fmt{grid-template-columns:110px 1fr}
+  }
+
+  /* v2: иконки площадок, задачи, работа, база, форматы, доказательство */
+  .plat{display:flex;gap:10px;flex-wrap:wrap}
+  .plat span{width:46px;height:46px;border-radius:13px;background:rgba(255,255,255,.06);border:1px solid var(--line);display:grid;place-items:center}
+  .plat i{width:22px;height:22px;background:var(--fg);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+  .stat .plat{margin-bottom:12px;display:grid;grid-template-columns:repeat(3,34px);gap:8px}
+  .stat .plat span{width:34px;height:34px;border-radius:10px}
+  .stat .plat i{width:16px;height:16px}
+  .ask{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  .ask p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .spec{margin-top:24px;padding:22px 24px;border-left:3px solid var(--acc)}
+  .spec b{display:block;font:800 13px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+  .spec p{color:#c3c7c3;line-height:1.42}
+  .goals{display:grid;gap:14px}
+  .goal{padding:22px 24px}
+  .goal h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .goal p{color:#b9bdb9;margin-top:8px;line-height:1.4;font-size:15px}
+  .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px;margin-top:34px}
+  .db{display:grid;grid-template-columns:1.45fr .55fr;gap:14px;margin-top:34px;align-items:start}
+  .db img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .db .txt{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:26px}
+  .db .txt p{color:#c3c7c3;line-height:1.45}
+  .fmt-media{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .fmt-media .media{aspect-ratio:9/16}
+  .fmt-media.car .media{aspect-ratio:3/4}
+  .fmt-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media .views{z-index:1;pointer-events:none}
+  .proof{display:grid;grid-template-columns:240px 240px 120px 1fr;gap:14px;align-items:center;margin-top:34px}
+  .proof .reel{aspect-ratio:9/16}
+  .proof .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .proof figure{margin:0}
+  .proof figure img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .proof figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .proof .arrow{text-align:center}
+  .proof .arrow svg{width:110px;height:56px}
+  @media (max-width:900px){
+    .ask,.db,.db .txt{grid-template-columns:1fr}
+    .proof{grid-template-columns:1fr 1fr}
+    .proof .arrow{grid-column:1/-1}
+    .proof .arrow svg{transform:rotate(90deg)}
+    .proof .rstack{grid-column:1/-1}
+    .fmt-media{grid-template-columns:1fr 1fr}
+  }
+  /* видео-отзывы клиентов */
+  .vrev{display:grid;grid-template-columns:280px 1fr 280px;gap:24px;align-items:center;margin-top:34px}
+  .vrev .reel{aspect-ratio:9/16;background:#000}
+  .vrev video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .vrev .views{z-index:1;pointer-events:none}
+  .vmid{display:grid;gap:12px;justify-items:center;text-align:center}
+  .vmid .rshot{max-width:420px}
+  @media (max-width:900px){
+    .vrev{grid-template-columns:1fr 1fr}
+    .vmid{grid-column:1/-1;order:3}
+  }
+  /* рекламные креативы */
+  .scope-note{margin-top:14px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:15px;max-width:640px}
+  .ads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:900px}
+  .ads .reel{aspect-ratio:9/16;background:#000}
+  .ads video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ads .tag{position:absolute;top:12px;left:12px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  @media (max-width:900px){ .ads{grid-template-columns:1fr 1fr} }
+  /* результат: крупные показатели и сравнение профиля */
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .kpi{padding:30px 28px}
+  .kpi b{display:block;font:900 clamp(32px,3.6vw,52px)/1 Montserrat,sans-serif;color:var(--acc);letter-spacing:-.02em;white-space:nowrap}
+  .kpi span{display:block;margin-top:12px;font-size:16px;color:#c3c7c3}
+  .compare{display:grid;grid-template-columns:minmax(0,300px) auto minmax(0,300px);justify-content:center;align-items:center;gap:30px;margin-top:40px}
+  .cmp-mid{text-align:center;display:grid;justify-items:center;gap:6px}
+  .cmp-mid b{font:900 56px/1 Montserrat,sans-serif;color:var(--acc)}
+  .cmp-mid svg{width:120px;height:40px}
+  @media (max-width:900px){
+    .kpis{grid-template-columns:1fr}
+    .compare{grid-template-columns:1fr 1fr;gap:14px}
+    .cmp-mid{grid-column:1/-1;order:-1}
+  }
+  /* AI-обработка: видео из фото и очистка фото до/после */
+  .ba{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);--p:50%;user-select:none}
+  .ba .layer{position:absolute;inset:0;display:grid;place-items:center}
+  .ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);transform:translateX(-1px);pointer-events:none}
+  .ba .handle::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--acc);color:#0b0c0c;display:grid;place-items:center;font:800 14px Montserrat,sans-serif}
+  .ba .btag{position:absolute;top:10px;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px;pointer-events:none}
+  .ba .btag.l{left:10px}.ba .btag.r{right:10px;color:var(--acc)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+  .ba .ph{font-size:12px;color:rgba(255,255,255,.6)}
+  /* карусель: листаемые слайды */
+  .cs{position:relative;margin-top:34px}
+  .cs-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none}
+  .cs-track::-webkit-scrollbar{display:none}
+  .cs-track{align-items:flex-start}
+  .cs-track img{flex:none;width:min(340px,78vw);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start;border:1px solid var(--line)}
+  .cs-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:50px;height:50px;border-radius:50%;
+    background:rgba(15,16,16,.75);border:1px solid var(--line);color:var(--fg);font:300 28px/1 Montserrat,sans-serif;backdrop-filter:blur(8px)}
+  .cs-btn:hover{color:var(--acc);border-color:var(--acc)}
+  .cs-btn.cs-prev{left:-14px}.cs-btn.cs-next{right:-14px}
+  .cs-count{margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--mute)}
+  .cs-count .hand{font-size:22px;margin-left:6px}
+  @media (max-width:900px){ .cs-btn{display:none} }
+  /* AI: карточки видео и очистки */
+  .ai-video,.ai-clean{padding:20px}
+  .ai-video .reel{aspect-ratio:9/16;background:#000}
+  .ai-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ai-video .tag{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .ai3 h3{font:800 18px Montserrat,sans-serif;text-transform:uppercase;margin-top:16px}
+  .ai-clean h3{margin-top:0}
+  .ai3 p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+
+  /* AI v4: узкая колонка с видео, справа два горизонтальных ползунка друг под другом */
+  .ai3{display:grid;grid-template-columns:.37fr .63fr;gap:14px;margin-top:34px;max-width:940px}
+  .ai3 .ai-video{display:flex;flex-direction:column;gap:16px;padding:20px}
+  .ai3 .ai-video .reel{order:-1}
+  .ai3 .ai-video h3{margin-top:0}
+  .ai3 .ai-txt .hand{display:block;margin-top:12px}
+  .ai3 .ba-grid{grid-template-columns:1fr}
+  .ai3 .ba-grid .ba{aspect-ratio:16/9}
+  @media (max-width:900px){
+    .ai3{grid-template-columns:1fr}
+    .ai3 .ai-video .reel{max-width:260px}
+  }
+  .todo-note{font-size:12px;color:#6c716e;margin-top:8px}
+  .ph-media{display:grid;place-items:center;color:rgba(255,255,255,.45);font-size:12px;text-align:center}
+  .res-cards{grid-template-columns:repeat(3,1fr);margin-top:14px}
+  .ads.four{grid-template-columns:repeat(4,1fr);max-width:none}
+  .fmt-panel{display:none}
+  .fmt-panel.on{display:block}
+  .c-panel{display:none;margin-top:22px}
+  .c-panel.on{display:block}
+  .fmt-desc{padding:22px 26px;margin-top:20px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+  .fmt-desc p{color:#c3c7c3;line-height:1.45}
+  .fmt-desc ul{list-style:none}
+  .fmt-desc li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+  .fmt-desc li::before{content:"✦ ";color:var(--acc)}
+  .scope-note{margin-top:10px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:15px;max-width:640px}
+  .lbl-row{font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin-top:30px}
+  .lbl-row + .ads,.lbl-row + .ai-grid{margin-top:12px}
+  .bs{display:grid;grid-template-columns:1fr 260px 260px;gap:14px;align-items:center;margin-top:34px}
+  .bs .txt{padding:26px}
+  .bs .txt p{color:#c3c7c3;line-height:1.45}
+  .bs .txt .hand{display:block;margin-top:14px}
+  .bs .reel{aspect-ratio:9/16;background:#000}
+  .bs video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .bs .tag,.ads .tag{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+  .ai-grid .media{aspect-ratio:4/5}
+  .cs-track video{flex:none;width:min(340px,78vw);aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start;border:1px solid var(--line);background:#000}
+  @media (max-width:900px){
+    .res-cards,.bs{grid-template-columns:1fr}
+    .bs .reel{max-width:260px}
+    .ai-grid{grid-template-columns:1fr 1fr}
+    .ads.four{grid-template-columns:1fr 1fr}
+    .fmt-desc{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a href="shooting.html">Съёмка под ключ</a><a class="on" href="index.html#cases">Кейсы</a><a href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+  <div class="ghost">BOGEMICA</div>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> / <a href="index.html#cases">Кейсы</a> / BOGEMICA</div>
+    <div class="topgrid">
+      <div>
+        <h1>BOGEMICA</h1>
+        <div class="niche">Сценические костюмы для бодибилдинга</div>
+        <p class="lead">Пошив сценических костюмов для бодибилдинга.<br><span style="white-space:nowrap">Продвижение на рынке Японии.</span></p>
+        <div class="tags"><span>Ведение под ключ</span><span>Рынок Японии</span><span>Локализация</span><span>AI-контент</span><span>Reels</span><span>2 месяца</span></div>
+      </div>
+      <div class="main-res glass">
+        <span class="hand">главный результат ↓</span>
+        <b>AI</b>
+        <span>премиальный контент вместо дорогих fashion-съёмок</span>
+      </div>
+    </div>
+    <div class="stats" style="margin-top:40px">
+      <div class="stat glass"><b class="acc">Япония</b><span>продвижение бренда на новом рынке</span></div>
+      <div class="stat glass"><b>AI-модели</b><span>имиджевые фото для демонстрации коллекций</span></div>
+      <div class="stat glass"><b>2 мес</b><span>ведение под ключ</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="ask">
+    <div>
+      <div class="kicker">Старт</div>
+      <h2>Запрос клиента</h2>
+      <p class="big">Нужен был специалист, который комплексно закроет стратегию и контент: сценарии, съёмки, монтаж, дизайн и публикации.</p>
+      <div class="spec glass">
+        <b>Специфика проекта</b>
+        <p>Нишевый продукт с высоким чеком. Полностью дистанционный цикл заказа, от замеров до доставки, требует максимальной прозрачности и доверия.</p>
+      </div>
+    </div>
+    <div>
+      <div class="kicker">Цели</div>
+      <h2>Задачи проекта</h2>
+      <div class="goals" style="margin-top:22px">
+        <div class="goal glass"><h3>Премиальность и качество</h3><p>Сохранить премиальность в картинке и показать качество пошива: за что платит клиент.</p></div>
+        <div class="goal glass"><h3>Прозрачный продукт</h3><p>Сформировать доверие при онлайн-заказе через детальную демонстрацию процессов и качества.</p></div>
+        <div class="goal glass"><h3>Доверие через Tone of Voice</h3><p>Выстроить коммуникацию, органичную для менталитета и этикета японских женщин.</p></div>
+        <div class="goal glass"><h3>AI-контент</h3><p>Визуализировать посадку и крой на AI-моделях вместо стандартной съёмки.</p></div>
+        <div class="goal glass"><h3>Локализация</h3><p>Перевести весь контент на японский язык.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Процесс</div>
+    <h2>Работа над проектом</h2>
+    <div class="work">
+      <div class="step glass"><i>01</i><div><h3>Аналитика и стратегия</h3><p>Изучение специфики японской аудитории, сценарии и контент-план, закрывающие страхи при удалённом заказе.</p></div></div>
+      <div class="step glass"><i>02</i><div><h3>Контент</h3><p>Проведение съёмок, монтаж видео и графические карусели.</p></div></div>
+      <div class="step glass"><i>03</i><div><h3>AI-контент</h3><p>Демонстрация изделий на AI-моделях, генерация и усиление визуального ряда, озвучка видео на японском языке.</p></div></div>
+      <div class="step glass"><i>04</i><div><h3>Локализация</h3><p>Перевод всех материалов на японский язык (посты, сторис, видео) с учётом культурного контекста.</p></div></div>
+      <div class="step glass"><i>05</i><div><h3>UGC и амбассадоры</h3><p>Адаптация и стилизация фото и видео от клиентов под эстетику и цели бренда.</p></div></div>
+      <div class="step glass"><i>06</i><div><h3>Администрирование</h3><p>Систематизация базы знаний, фото и видео материалов и каталога изделий в единой системе.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Итоги</div>
+    <h2>Что сделано за 2 месяца</h2>
+    <p class="scope-note">Проект был коротким, поэтому здесь не цифры роста, а то, что я успела построить: систему контента для нового рынка, которую команда может вести дальше.</p>
+    <div class="goals res-cards">
+      <div class="goal glass"><h3>Изделия на AI-моделях</h3><p>Посадку и крой показали на AI-моделях, без отдельных fashion-съёмок для каждой коллекции.</p></div>
+      <div class="goal glass"><h3>Контент, который отвечает на страхи</h3><p>Ролики и карусели о замерах, пошиве и деталях отделки: клиентка заранее видит, за что платит при удалённом заказе.</p></div>
+      <div class="goal glass"><h3>Всё на японском</h3><p>Посты, сторис и видео переведены и озвучены на японском, а тон адаптирован под японскую аудиторию.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="kicker">Форматы</div>
+    <h2>Форматы видео</h2>
+    <div class="tabs" id="ftabs"><button class="on" data-i="0">Видео с AI</button><button data-i="1">Обзоры на японском</button><button data-i="2">Обзоры костюмов</button></div>
+    <div class="fmt-panel on" data-i="0">
+      <div class="fmt-desc glass">
+        <p>Изделия на AI-моделях вместо дорогих fashion-съёмок: видно посадку и крой, а премиальная картинка сохраняется.</p>
+        <ul><li>Демонстрация посадки и кроя</li><li>Премиальная картинка без fashion-съёмки</li><li>Генерация и усиление визуального ряда</li></ul>
+      </div>
+      <p class="scope-note">Не все ролики полностью сгенерированы: часть из них — реальная съёмка, дополненная AI-контентом.</p>
+      <div class="ads four">
+        <div class="media reel"><video src="video/bogemica-ai-1.mp4" controls playsinline preload="metadata"></video><span class="tag">Видео 1</span></div>
+        <div class="media reel"><video src="video/bogemica-ai-2.mp4" controls playsinline preload="metadata"></video><span class="tag">Видео 2</span></div>
+        <div class="media reel"><video src="video/bogemica-ai-3.mp4" controls playsinline preload="metadata"></video><span class="tag">Видео 3</span></div>
+        <div class="media reel"><video src="video/bogemica-ai-4.mp4" controls playsinline preload="metadata"></video><span class="tag">Видео 4</span></div>
+      </div>
+    </div>
+    <div class="fmt-panel" data-i="1">
+      <div class="fmt-desc glass">
+        <p>Обзорные и разговорные ролики на японском языке: изделия, посадка и детали пошива. Родной язык и тон коммуникации делают бренд понятным и близким японской аудитории.</p>
+        <ul><li>Озвучка на японском</li><li>Обзор изделий и посадки</li><li>Tone of Voice под японскую аудиторию</li></ul>
+      </div>
+      <div class="ads four">
+        <div class="media reel"><video src="video/bogemica-jp-1.mp4" controls playsinline preload="metadata"></video><span class="tag">Обзор 1</span></div>
+        <div class="media reel"><video src="video/bogemica-jp-2.mp4" controls playsinline preload="metadata"></video><span class="tag">Обзор 2</span></div>
+        <div class="media reel"><video src="video/bogemica-jp-3.mp4" controls playsinline preload="metadata"></video><span class="tag">Обзор 3</span></div>
+        <div class="media reel"><video src="video/bogemica-jp-4.mp4" controls playsinline preload="metadata"></video><span class="tag">Обзор 4</span></div>
+      </div>
+    </div>
+    <div class="fmt-panel" data-i="2">
+      <div class="fmt-desc glass">
+        <p>Ролики с обзором костюмов: детали, отделка и посадка крупным планом. Показывают качество пошива, за которое платит клиент.</p>
+        <ul><li>Детали и отделка крупным планом</li><li>Посадка на фигуре</li><li>Качество пошива</li></ul>
+      </div>
+      <div class="ads four">
+        <div class="media reel"><video src="video/bogemica-costume-1.mp4" controls playsinline preload="metadata"></video><span class="tag">Костюм 1</span></div>
+        <div class="media reel"><video src="video/bogemica-costume-4.mp4" controls playsinline preload="metadata"></video><span class="tag">Костюм 2</span></div>
+        <div class="media reel"><video src="video/bogemica-costume-3.mp4" controls playsinline preload="metadata"></video><span class="tag">Костюм 3</span></div>
+        <div class="media reel"><video src="video/bogemica-costume-2.mp4" controls playsinline preload="metadata"></video><span class="tag">Костюм 4</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">За кадром</div>
+    <h2>Съёмка в студии</h2>
+    <div class="bs">
+      <div class="txt glass">
+        <p>Немного бэкстейджа с одной из съёмок. Прежде чем в кадре появится готовый образ, всё собирается на месте: подиум, свет и манекен.</p><p style="margin-top:10px">Отдельное внимание посадке. В этой нише костюм должен сидеть идеально и максимально выгодно подчёркивать фигуру спортсменки, поэтому на съёмке его важно правильно надеть.</p>
+        <span class="hand">так выглядит подготовка к кадру</span>
+      </div>
+      <div class="media reel"><video src="video/prep-timelapse.mp4" autoplay muted loop playsinline></video><span class="tag">Подготовка</span></div>
+      <div class="media reel"><video src="video/prep-styling.mp4" autoplay muted loop playsinline data-rate="2"></video><span class="tag">Продукт к кадру</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Карусели</div>
+    <h2>Примеры каруселей</h2>
+    <div class="tabs" id="ctabs"><button class="on" data-i="0">Юбки для позирования</button><button data-i="1">Детали отделки</button><button data-i="2">Процесс пошива</button><button data-i="3">Украшения</button><button data-i="4">Магия света</button></div>
+    <div class="c-panel on" data-i="0">
+      <p class="sub">Карусель о новом продукте бренда: зачем спортсменке юбка для позирования и как она помогает сохранить сценическое платье.</p>
+      <p class="scope-note">Посадка юбки на модели сгенерирована с помощью AI: так продукт показан без отдельной фотосессии.</p>
+      <div class="cs">
+        <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+        <div class="cs-track">
+          <img src="img/carousels/bogemica-skirt-1.webp" alt="Слайд 1 карусели «Юбки для позирования»" loading="lazy">
+          <img src="img/carousels/bogemica-skirt-2.webp" alt="Слайд 2 карусели «Юбки для позирования»" loading="lazy">
+          <img src="img/carousels/bogemica-skirt-3.webp" alt="Слайд 3 карусели «Юбки для позирования»" loading="lazy">
+          <img src="img/carousels/bogemica-skirt-4.webp" alt="Слайд 4 карусели «Юбки для позирования»" loading="lazy">
+        </div>
+        <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+      </div>
+      <div class="cs-count"><span class="cs-cur">1</span> / 4 · <span class="hand">листай →</span></div>
+    </div>
+    <div class="c-panel" data-i="1">
+      <p class="sub">Мини-карусель на японском о деталях костюма: вертикальная линия страз на спине и градиент из камней.</p>
+      <div class="cs">
+        <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+        <div class="cs-track">
+          <img src="img/carousels/bogemica-details-1.webp" alt="Слайд 1 карусели о деталях отделки" loading="lazy">
+          <img src="img/carousels/bogemica-details-2.webp" alt="Слайд 2 карусели о деталях отделки" loading="lazy">
+          <video src="video/bogemica-details.mp4" controls playsinline preload="metadata"></video>
+        </div>
+        <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+      </div>
+      <div class="cs-count"><span class="cs-cur">1</span> / 3 · <span class="hand">листай →</span></div>
+    </div>
+    <div class="c-panel" data-i="2">
+      <p class="sub">Карусель о процессе пошива: от выбора материалов до примерки. Клиентка заранее видит этапы работы и понимает, как фиксируются сроки и бюджет костюма.</p>
+      <div class="cs">
+        <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+        <div class="cs-track">
+          <img src="img/carousels/bogemica-process-1.webp" alt="Слайд карусели: выбор материалов" loading="lazy">
+          <img src="img/carousels/bogemica-process-2.webp" alt="Слайд карусели: индивидуальные лекала" loading="lazy">
+          <img src="img/carousels/bogemica-process-3.webp" alt="Слайд карусели: пошив базы и примерка" loading="lazy">
+        </div>
+        <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+      </div>
+      <div class="cs-count"><span class="cs-cur">1</span> / 3 · <span class="hand">листай →</span></div>
+    </div>
+    <div class="c-panel" data-i="3">
+      <p class="sub">Карусель на английском об украшениях к сценическому образу: от идеи и эскиза до надёжных застёжек, которые не подведут на сцене.</p>
+      <p class="scope-note">Модель на слайдах сгенерирована с помощью AI.</p>
+      <div class="cs">
+        <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+        <div class="cs-track">
+          <img src="img/carousels/bogemica-jewellery-1.webp" alt="Слайд карусели об украшениях: обложка" loading="lazy">
+          <img src="img/carousels/bogemica-jewellery-2.webp" alt="Слайд карусели об украшениях: эскиз" loading="lazy">
+          <img src="img/carousels/bogemica-jewellery-3.webp" alt="Слайд карусели об украшениях: надёжность" loading="lazy">
+        </div>
+        <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+      </div>
+      <div class="cs-count"><span class="cs-cur">1</span> / 3 · <span class="hand">листай →</span></div>
+    </div>
+    <div class="c-panel" data-i="4">
+      <p class="sub">Мини-карусель на японском об украшениях: как длинные серьги визуально вытягивают шею, а массивный браслет делает акцент на руках в любой позе.</p>
+      <div class="cs">
+        <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+        <div class="cs-track">
+          <img src="img/carousels/bogemica-light-1.webp" alt="Слайд 1 карусели «Магия света»" loading="lazy">
+          <img src="img/carousels/bogemica-light-2.webp" alt="Слайд 2 карусели «Магия света»" loading="lazy">
+          <img src="img/carousels/bogemica-light-3.webp" alt="Слайд 3 карусели «Магия света»" loading="lazy">
+          <img src="img/carousels/bogemica-light-4.webp" alt="Слайд 4 карусели «Магия света»" loading="lazy">
+        </div>
+        <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+      </div>
+      <div class="cs-count"><span class="cs-cur">1</span> / 4 · <span class="hand">листай →</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Отзывы</div>
+    <h2>Что говорит команда</h2>
+    <div class="rwall">
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-7.webp" style="max-width:256px" alt="Отзыв участницы съёмки об идее и монтаже"><figcaption>участница съёмки: об идее, сценарии, монтаже, AI-переводе и страхе камеры</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-1.webp" style="max-width:344px" alt="Отзыв участницы съёмки"><figcaption>участница съёмки: об обзоре на японском, где нейросеть перевела речь её голосом</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-4.webp" style="max-width:312px" alt="Реакция на рилс о цифровых лекалах"><figcaption>реакция на рилс о цифровых лекалах</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-5.webp" style="max-width:270px" alt="Платье отсняли до просьбы"><figcaption>платье успели отснять ещё до просьбы</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-2.webp" style="max-width:344px" alt="Отзыв команды BOGEMICA"><figcaption>команда BOGEMICA: о съёмках и результате</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-3.webp" style="max-width:176px" alt="Отзыв о ролике"><figcaption>участница съёмки о том же ролике</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/bogemica-otzyv-6.webp" style="max-width:126px" alt="Короткая реакция на контент"><figcaption>реакция на готовый контент</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="cta-block glass">
+    <div>
+      <h2>Хотите так же?</h2>
+      <p>Расскажите о своём проекте: разберём задачу и предложу, с чего начать.</p>
+    </div>
+    <div class="btns"><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn s" href="services.html">Все услуги</a></div>
+  </div>
+
+  <a class="next" href="case-aquablast.html">
+    <span class="lbl kicker">Следующий кейс →</span>
+    <div class="ghost">AQUABLAST</div>
+  </a>
+
+  <footer><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></footer>
+</main>
+
+<script>
+  // бэкстейдж: второй ролик ускорен
+  document.querySelectorAll('video[data-rate]').forEach(v => {
+    const r = +v.dataset.rate; v.playbackRate = r; v.addEventListener('loadedmetadata', () => v.playbackRate = r);
+  });
+  // форматы: вкладки переключают панели, видео в скрытой панели ставится на паузу
+  document.querySelectorAll('#ftabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#ftabs button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.fmt-panel').forEach(p => {
+      const on = p.dataset.i === b.dataset.i;
+      p.classList.toggle('on', on);
+      if (!on) p.querySelectorAll('video').forEach(v => v.pause());
+    });
+  });
+  // вкладки каруселей
+  document.querySelectorAll('#ctabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#ctabs button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.c-panel').forEach(p => {
+      const on = p.dataset.i === b.dataset.i;
+      p.classList.toggle('on', on);
+      if (!on) p.querySelectorAll('video').forEach(v => v.pause());
+    });
+  });
+  // карусели: стрелки листают по одному слайду, счётчик следит за прокруткой
+  document.querySelectorAll('.cs').forEach(box => {
+    const track = box.querySelector('.cs-track');
+    const n = track.children.length;
+    const cur = box.nextElementSibling.querySelector('.cs-cur');
+    const step = () => track.firstElementChild.getBoundingClientRect().width + 14;
+    box.querySelector('.cs-prev').onclick = () => track.scrollBy({ left: -step() });
+    box.querySelector('.cs-next').onclick = () => track.scrollBy({ left: step() });
+    track.addEventListener('scroll', () => {
+      const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      cur.textContent = end ? n : Math.min(n, Math.round(track.scrollLeft / step()) + 1);
+    });
+  });
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

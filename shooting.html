@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Съёмка под ключ на вашей локации: свет, звук, камера и режиссура в кадре.">
+<meta property="og:title" content="Съёмка под ключ · Юлия, контент-маркетолог">
+<meta property="og:description" content="Съёмка под ключ на вашей локации: свет, звук, камера и режиссура в кадре.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Съёмка под ключ · Юлия, контент-маркетолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h2{font:800 clamp(30px,3.6vw,48px)/1.05 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  .sub{color:#b9bdb9;font-size:17px;line-height:1.42;max-width:640px;margin-top:14px}
+  section{padding:100px 0 0}
+  .note{font-size:12px;color:#6c716e}
+  .play{width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:16px solid #0b0c0c;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .media{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px;border:1px solid var(--line)}
+  .media small{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75)}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:15px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover,nav .links a.on{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+
+  /* первый экран */
+  .top{position:relative;padding:150px 0 40px;overflow:hidden;
+    background:radial-gradient(ellipse 55% 70% at 75% 35%,#34302a 0%,#141413 50%,#0b0c0c 80%)}
+  .top .ghost{position:absolute;top:70px;left:-1vw;font:900 clamp(110px,19vw,320px)/.8 Montserrat,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.05);pointer-events:none;white-space:nowrap}
+  .topgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:50px;align-items:center;position:relative}
+  .top h1{font:900 clamp(32px,4.6vw,68px)/.95 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+  .top h1 span{color:var(--acc)}
+  .top .lead{font-size:19px;line-height:1.42;color:#c3c7c3;margin-top:24px;max-width:560px}
+  .top .btns{margin-top:30px}
+  .kit{padding:26px;position:relative}
+  .kit .hand{position:absolute;top:-40px;left:10px;transform:rotate(-4deg)}
+  .kit h3{font:800 15px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+  .kit ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .kit li{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .kit li::before{content:"✓ ";color:var(--acc);font-weight:700}
+  .kit p{margin-top:18px;font-size:15px;color:#b9bdb9;line-height:1.4}
+
+  /* свет в три шага */
+  .light{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:center;margin-top:36px}
+  .shot{aspect-ratio:4/5}
+  .shot .num{position:absolute;top:14px;left:14px;font:900 28px Montserrat,sans-serif;color:var(--acc)}
+  .shot .cap{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+  .shot .cap b{display:block;font:800 15px Montserrat,sans-serif;text-transform:uppercase}
+  .shot .cap span{font-size:13px;color:#c3c7c3}
+  .shot .ph{font-size:12px;color:rgba(255,255,255,.45)}
+  .light .arr svg{width:46px;height:30px}
+
+  /* до/после: слайдер */
+  .pair{display:grid;grid-template-columns:minmax(0,860px);justify-content:center;gap:14px;margin-top:36px}
+  .ba{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;border:1px solid var(--line);--p:50%;user-select:none}
+  .ba .layer{position:absolute;inset:0;display:grid;place-items:center}
+  .ba .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);transform:translateX(-1px);pointer-events:none}
+  .ba .handle::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;
+    background:var(--acc);color:#0b0c0c;display:grid;place-items:center;font:800 16px Montserrat,sans-serif}
+  .ba .tag{position:absolute;top:14px;font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;background:rgba(0,0,0,.55);padding:6px 12px;border-radius:999px;pointer-events:none}
+  .ba .tag.l{left:14px}.ba .tag.r{right:14px;color:var(--acc)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+  .ba .layer img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+  .ba .ph{font-size:12px;color:rgba(255,255,255,.5)}
+  .pair h3{font:800 18px Montserrat,sans-serif;text-transform:uppercase;margin-top:16px}
+  .pair p{font-size:14px;color:var(--mute);margin-top:6px;line-height:1.4}
+
+  /* звук */
+  .sound{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;margin-top:36px;align-items:center}
+  .player{padding:26px}
+  .toggle{display:inline-flex;background:rgba(255,255,255,.06);border-radius:999px;padding:4px}
+  .toggle button{padding:9px 20px;border-radius:999px;font:800 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+  .toggle button.on{background:var(--acc);color:#0b0c0c}
+  .wave{display:flex;align-items:center;gap:3px;height:110px;margin:24px 0 18px}
+  .wave i{flex:1;border-radius:3px;background:var(--acc);transition:height .35s,opacity .35s}
+  .wave.noisy i{background:#7d817e}
+  .prow{display:flex;align-items:center;gap:14px}
+  .prow .play{width:46px;height:46px;box-shadow:none}
+  .prow .play::after{border-left-width:13px;border-top-width:8px;border-bottom-width:8px}
+  .prow span{font-size:14px;color:#b9bdb9}
+
+  /* монтаж */
+  .edit{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:36px;max-width:820px}
+  .edit .reel{aspect-ratio:9/16}
+  .edit .lbl{position:absolute;top:14px;left:14px;font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;background:rgba(0,0,0,.55);padding:6px 12px;border-radius:999px}
+  .edit .lbl.acc{color:var(--acc)}
+  .edit .mid{text-align:center}
+  .edit .mid svg{width:80px;height:40px}
+
+  /* оборудование */
+  .gear{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:36px}
+  .item{padding:16px 16px 22px}
+  .item .pic{aspect-ratio:16/10;border-radius:12px;background:radial-gradient(ellipse at 50% 45%,#2f3431,#141615 72%);display:flex;align-items:center;justify-content:center;gap:8%;padding:7% 8%}
+  .item .pic img{display:block;max-width:100%;max-height:100%;min-width:0;object-fit:contain;filter:drop-shadow(0 16px 26px rgba(0,0,0,.55))}
+  .item .pic.duo img{max-width:44%}
+  .item h3{font:800 17px Montserrat,sans-serif;text-transform:uppercase;margin-top:16px}
+  .item .gain{margin-top:8px;font-size:15px;line-height:1.4;color:#c3c7c3}
+  .item .gain b{color:var(--acc);font-weight:500}
+
+  /* сама в кадре */
+  .self{display:grid;grid-template-columns:1fr 1.5fr;gap:24px;align-items:center;margin-top:36px}
+  .self-yt{aspect-ratio:16/9;cursor:pointer;background:#0f1110}
+  .self-yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:filter .3s}
+  .self-yt:hover img{filter:brightness(.95)}
+  .self-yt .play{position:relative;z-index:1;width:78px;height:78px}
+  .self-yt small{z-index:1}
+  .self-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .roles{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+  .roles li{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--glass)}
+  .roles i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 16px/1 Montserrat,sans-serif;font-style:normal}
+  .roles b{display:block;font:800 15px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  .roles span{display:block;margin-top:2px;font-size:14px;color:#c3c7c3}
+  .roles .yes{border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+  .roles .yes i{background:var(--acc);color:#0b0c0c}
+  .roles .yes i::before{content:"✓"}
+  .roles .no{opacity:.6}
+  .roles .no i{background:rgba(255,255,255,.1);color:#9aa09c}
+  .roles .no i::before{content:"✕"}
+  .roles .no b{text-decoration:line-through;text-decoration-thickness:2px}
+  .self-note{margin-top:18px;padding:20px 24px;font-size:16px;line-height:1.42;color:#c3c7c3}
+  .self-note b{color:var(--acc);font-weight:500}
+  .backstage{display:grid;grid-template-columns:1.3fr .6fr .6fr;gap:14px;align-items:center;margin-top:14px;padding:28px;
+    background:var(--glass);border:1px solid var(--line);border-radius:18px}
+  .backstage .reel{aspect-ratio:9/16}
+  .backstage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .backstage small{z-index:1;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+
+  /* как проходит съёмка */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px;counter-reset:s}
+  .step{padding:24px}
+  .step i{font:900 34px Montserrat,sans-serif;font-style:normal;color:var(--acc)}
+  .step h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;margin-top:12px}
+  .step p{font-size:14px;color:#b9bdb9;line-height:1.4;margin-top:8px}
+
+  .cta-block{margin-top:110px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;
+    background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),var(--glass)}
+  .cta-block h2{margin:0}
+  .cta-block p{color:#b9bdb9;margin-top:12px;font-size:17px}
+  footer{padding:60px 0 50px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .topgrid,.pair,.sound,.cta-block{grid-template-columns:1fr}
+    .kit{margin-top:40px}
+    .light{grid-template-columns:1fr}
+    .light .arr{transform:rotate(90deg);justify-self:center}
+    .shot{aspect-ratio:16/10}
+    .edit{grid-template-columns:1fr 1fr}
+    .self{grid-template-columns:1fr}
+    .backstage{grid-template-columns:1fr 1fr;padding:22px}
+    .backstage > div:first-child{grid-column:1/-1}
+    .edit .mid{display:none}
+    .gear{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .cta-block{padding:30px 22px}
+    section{padding-top:70px}
+  }
+  @media (max-width:560px){
+    .gear,.steps{grid-template-columns:1fr}
+  }
+  .self-rv{margin-top:26px}
+  .rv2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px;align-items:start}
+  .rv2 figure{margin:0;padding:12px;border-radius:16px}
+  .rv2 img{display:block;width:100%;border-radius:10px}
+  .rv2 figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  @media (max-width:900px){.rv2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a class="on" href="shooting.html">Съёмка под ключ</a><a href="index.html#cases">Кейсы</a><a href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+  <div class="ghost">СЪЁМКА</div>
+  <div class="wrap topgrid">
+    <div>
+      <div class="kicker">Съёмка под ключ</div>
+      <h1 style="margin-top:14px">Приезжаю со&nbsp;всем <span>оборудованием</span></h1>
+      <p class="lead">Вам не нужно ничего покупать, арендовать и выставлять. Свет, звук, камеру и стабилизацию я привожу с собой и настраиваю прямо на вашей локации.</p>
+      <div class="btns"><a class="btn p" href="#color">Как это выглядит</a><a class="btn s" href="services.html">Услуги</a></div>
+    </div>
+    <div class="kit glass">
+      <span class="hand">вам остаётся только прийти в кадр</span>
+      <h3>Беру на себя</h3>
+      <ul><li>Свет</li><li>Звук</li><li>Камера</li><li>Стабилизация</li><li>Штативы</li><li>Режиссура в кадре</li><li>Монтаж</li></ul>
+      <p>Подскажу, как держаться в кадре и что говорить. Даже если вы никогда не снимались.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="color">
+    <div class="kicker">Цвет</div>
+    <h2>До и после цветокоррекции</h2>
+    <p class="sub">Потяните за ползунок. Одинаковые кадры: слева исходник с камеры, справа готовое видео.</p>
+    <div class="pair">
+      <div>
+        <div class="ba" style="aspect-ratio:16/9">
+          <div class="layer after"><img src="img/cvet-after.webp" alt="Кадр после цветокоррекции" draggable="false"></div>
+          <div class="layer before"><img src="img/cvet-before.webp" alt="Исходный кадр с камеры" draggable="false"></div>
+          <div class="handle"></div><span class="tag l">До</span><span class="tag r">После</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Сравнить до и после">
+        </div>
+        <h3>Цветокоррекция</h3>
+        <p>Свет, контраст и тон кожи. Картинка выглядит дорого и в одном стиле с брендом.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Оборудование</div>
+    <h2>Что я привожу с собой</h2>
+    <p class="sub">И что это даёт вам.</p>
+    <div class="gear">
+      <div class="item glass"><div class="pic duo"><img src="img/gear/iphone.webp" alt="iPhone"><img src="img/gear/osmo-pocket-3.webp" alt="DJI Osmo Pocket 3"></div><h3>Камеры: iPhone и DJI Osmo Pocket 3</h3><p class="gain"><b>Высокое качество в любом формате</b>: рилсы, YouTube-ролики и съёмка с двух камер сразу, чтобы в монтаже были разные ракурсы.</p></div>
+      <div class="item glass"><div class="pic"><img src="img/gear/osmo-mobile-7.webp" alt="Стабилизатор DJI Osmo Mobile 7"></div><h3>Стабилизатор DJI Osmo Mobile 7</h3><p class="gain"><b>Плавная картинка без тряски</b>, даже когда снимаем на ходу: обзоры, экскурсии по производству, процесс работы.</p></div>
+      <div class="item glass"><div class="pic"><img src="img/gear/dji-mic-3.webp" alt="Петличные микрофоны DJI Mic 3"></div><h3>Петлички DJI Mic 3</h3><p class="gain"><b>Чистый звук</b> без хрипов, шипения и сбоев. В видео звук важнее всего: плохую картинку зритель ещё простит, а плохой звук — нет, он просто пролистает.</p></div>
+      <div class="item glass"><div class="pic duo"><img src="img/gear/led-panel.webp" alt="LED-панель на штативе"><img src="img/gear/ulanzi.webp" alt="Надувные лампы Ulanzi"></div><h3>Свет: LED-панель и лампы Ulanzi</h3><p class="gain"><b>Студийная картинка там, где удобно вам</b>: в офисе, цеху, шоуруме или помещении без окон. Свет выставляю под задачу — тёплый, нейтральный или холодный.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">В кадре</div>
+    <h2>Я знаю, каково быть в кадре</h2>
+    <div class="self">
+      <div>
+        <p class="sub" style="margin-top:0">Этот ролик здесь не как пример моей съёмки. Он доказывает другое: я сама выступаю спикером и знаю, каково стоять по ту сторону камеры. Кто что делал:</p>
+        <ul class="roles">
+          <li class="yes"><i></i><div><b>Текст</b><span>придумала сама</span></div></li>
+          <li class="yes"><i></i><div><b>Режиссура</b><span>сама решала, что говорить и как подать</span></div></li>
+          <li class="yes"><i></i><div><b>Выступление</b><span>я в кадре</span></div></li>
+          <li class="no"><i></i><div><b>Съёмка</b><span>снимала команда проекта</span></div></li>
+          <li class="no"><i></i><div><b>Монтаж</b><span>монтаж делала команда проекта</span></div></li>
+        </ul>
+      </div>
+      <div class="media self-yt yt" data-id="p_6e0mcuC4E"><img src="https://i.ytimg.com/vi/p_6e0mcuC4E/maxresdefault.jpg" alt="Видео, где Юлия выступает как спикер"><span class="play"></span><small>видео со мной · YouTube</small></div>
+    </div>
+    <p class="self-note glass">Поэтому знаю, как это выглядит с той стороны камеры. Перед съёмкой обязательно знакомлюсь с героем, чтобы ему было со мной легко. А на площадке веду: подсказываю подачу и слова прямо на месте. <b>Учить сценарий наизусть не придётся.</b></p>
+    <div class="self-rv">
+      <span class="hand">что говорят герои съёмок ↓</span>
+      <div class="rv2">
+        <figure class="glass"><img src="img/reviews/bogemica-otzyv-7.webp" alt="Отзыв участницы съёмки: помогла преодолеть страх говорения на камеру"><figcaption>участница съёмки BOGEMICA: о страхе камеры</figcaption></figure>
+        <figure class="glass"><img src="img/reviews/bogemica-otzyv-2.webp" alt="Отзыв команды BOGEMICA: Вы зажигаете звёзды"><figcaption>команда BOGEMICA: о съёмках и результате</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Процесс</div>
+    <h2>Как проходит съёмка</h2>
+    <div class="steps">
+      <div class="step glass"><i>01</i><h3>Сценарий</h3><p>Заранее обсуждаем, что снимаем и где. Вы знаете план до моего приезда.</p></div>
+      <div class="step glass"><i>02</i><h3>Подготовка</h3><p>Приезжаю, выставляю свет, звук и камеру, готовлю продукт к кадру. Вы в это время занимаетесь делами.</p></div>
+      <div class="step glass"><i>03</i><h3>Съёмка</h3><p>Подсказываю, как стоять и что говорить. Снимаем столько дублей, сколько нужно.</p></div>
+      <div class="step glass"><i>04</i><h3>Монтаж</h3><p>Монтаж, цвет и звук. Отправляю готовые ролики на согласование.</p></div>
+    </div>
+    <div class="backstage">
+      <div>
+        <span class="hand">так выглядит подготовка ↓</span>
+        <p class="sub" style="margin-top:10px">Было: пустая белая стена. Стало: подиум, манекен и выставленный свет. Затем готовлю продукт к кадру. Всё это без вашего участия.</p>
+        <p class="note" style="margin-top:10px">реальный бэкстейдж со съёмки BOGEMICA</p>
+      </div>
+      <div class="media reel"><video src="video/prep-timelapse.mp4" autoplay muted loop playsinline></video><small>подиум, манекен и свет · таймлапс</small></div>
+      <div class="media reel"><video src="video/prep-styling.mp4" autoplay muted loop playsinline data-rate="2"></video><small>готовлю продукт к кадру</small></div>
+    </div>
+  </section>
+
+  <div class="cta-block glass">
+    <div>
+      <h2>Снимем у вас?</h2>
+      <p>Расскажите, что за бизнес и где снимаем. Предложу формат и пришлю план съёмки.</p>
+    </div>
+    <div class="btns"><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn s" href="services.html">Услуги</a></div>
+  </div>
+
+  <footer><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></footer>
+</main>
+
+<script>
+  // YouTube: с локального файла плеер не встраивается (ошибка 153), поэтому открываем ролик на YouTube
+  if (location.protocol === 'file:') document.querySelectorAll('.yt[data-id]').forEach(el => el.addEventListener('click', e => {
+    e.stopImmediatePropagation(); window.open('https://www.youtube.com/watch?v=' + el.dataset.id, '_blank');
+  }, true));
+  // видео со мной: плеер подгружается по клику
+  document.querySelectorAll('.self-yt').forEach(el => el.addEventListener('click', () => {
+    el.innerHTML = '<iframe src="https://www.youtube.com/embed/' + el.dataset.id + '?autoplay=1&rel=0&playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }, { once: true }));
+
+  // ускоренное воспроизведение бэкстейджа
+  document.querySelectorAll("video[data-rate]").forEach(v => {
+    const r = +v.dataset.rate; v.playbackRate = r; v.addEventListener("loadedmetadata", () => v.playbackRate = r);
+  });
+
+  // ползунки до/после
+  document.querySelectorAll('.ba input').forEach(inp => {
+    inp.oninput = () => inp.parentElement.style.setProperty('--p', inp.value + '%');
+  });
+
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Контент-маркетолог из Минска: стратегия, сценарии, съёмка со своим светом и звуком, монтаж Reels и рекламные креативы. Кейсы с цифрами.">
+<meta property="og:title" content="Юлия — контент-маркетолог и видео для бизнеса · Минск">
+<meta property="og:description" content="Контент-маркетолог из Минска: стратегия, сценарии, съёмка со своим светом и звуком, монтаж Reels и рекламные креативы. Кейсы с цифрами.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Юлия — контент-маркетолог и видео для бизнеса · Минск</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  /* зерно плёнки поверх всего */
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  @media (max-width:1080px){
+    .glass-md{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+      backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  }
+  .acc{color:var(--acc)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+
+  /* ---------- шапка ---------- */
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif;letter-spacing:.02em}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  nav .cta:hover{background:var(--acc);color:#0b0c0c}
+
+  /* ---------- первый экран: студийный свет ---------- */
+  .hero{position:relative;height:max(760px,min(100vh,940px));overflow:hidden;
+    background:radial-gradient(ellipse 55% 60% at 50% 42%,#3b3f3d 0%,#1b1d1c 48%,#0b0c0c 80%)}
+  .big{position:absolute;top:72px;left:0;right:0;text-align:center;pointer-events:none}
+  .big h1{font:900 clamp(140px,25vw,400px)/.78 Montserrat,sans-serif;letter-spacing:-.04em;color:rgba(255,255,255,.08)}
+  .role{position:absolute;left:4vw;top:calc(72px + clamp(140px,25vw,400px)*.78 + 14px);
+    font:800 15px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#5d625f}
+
+  /* фигура: кольцо лежит за человеком */
+  .figure{position:absolute;inset:0;pointer-events:none}
+  .person{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:84%;aspect-ratio:1/2;z-index:2}
+  .person svg{width:100%;height:100%;display:block}
+  .person::after{content:"";position:absolute;left:-20%;right:-20%;bottom:-30px;height:60px;border-radius:50%;
+    background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent)}
+  .person .ph-note{position:absolute;top:44%;left:0;right:0;text-align:center;font-size:12px;color:#6c716e;line-height:1.4}
+
+  .person.photo{aspect-ratio:4/5;height:76.6%;bottom:0}
+  .person.photo img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block;
+    filter:drop-shadow(0 20px 40px rgba(0,0,0,.45));
+    -webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+  .person.photo::after{display:none}
+
+  .dna{position:absolute;left:4vw;top:calc(72px + clamp(140px,25vw,400px)*.78 + 52px);width:390px;padding:24px 26px 22px;z-index:3}
+  .dna h2{font:800 22px/1.15 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+  .dna h2 span{position:relative;white-space:nowrap}
+  .dna h2 span svg{position:absolute;left:-4px;right:-4px;bottom:-10px;width:calc(100% + 8px);height:14px}
+  .dna .nums{margin:18px 0 14px;font:600 16px/1.7 Montserrat,sans-serif}
+  .dna .nums b{color:var(--acc);font-weight:800}
+  .dna p{font-size:15px;line-height:1.42;color:#b9bdb9}
+  .dna .btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .btn{padding:12px 17px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  .ring{position:absolute;left:50%;top:44%;width:clamp(420px,40vw,600px);aspect-ratio:1;transform:translate(-50%,-50%);z-index:1}
+  .ring svg{width:100%;height:100%;animation:spin 40s linear infinite}
+  .ring text{font:800 8.6px Montserrat,sans-serif;fill:var(--fg);opacity:.9}
+  .ring .orbit{fill:none;stroke:rgba(255,255,255,.12);stroke-width:.4}
+  .ring .orbit.acc{stroke:var(--acc);stroke-opacity:.5;stroke-dasharray:2 5}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .skills{position:absolute;right:4vw;top:22%;text-align:right;z-index:3}
+  .skills ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:340px;margin-left:auto}
+  .skills h3{font:800 15px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+  .skills li{font-size:14px;line-height:1.4;color:#c3c7c3;padding:7px 14px;border:1px solid var(--line);border-radius:999px;
+    background:rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .skills li:first-child{border-color:var(--acc);color:var(--acc);font-weight:600}
+
+  .visit{position:absolute;right:4vw;bottom:7%;width:290px;z-index:3}
+  .visit .hand{display:block;margin:0 0 4px 6px}
+  .visit .arrow{width:90px;height:70px;margin-left:30px;display:block}
+  .vcard{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,rgba(80,60,45,.65),rgba(20,20,20,.6))}
+  .play{width:58px;height:58px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:16px solid #0b0c0c;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .vcard small{position:absolute;left:14px;bottom:10px;font-size:12px;color:#c9ccc9}
+
+  .side{position:absolute;left:2vw;bottom:7%;display:flex;flex-direction:column;gap:18px;z-index:3;
+    font:700 12px Montserrat,sans-serif;color:var(--mute);letter-spacing:.1em}
+  .side a{writing-mode:vertical-rl;transform:rotate(180deg)}
+  .side a:hover{color:var(--acc)}
+
+  /* ---------- кейсы: карусель ---------- */
+  .cases{position:relative;padding:110px 0 120px;overflow:hidden;
+    background:radial-gradient(ellipse 60% 55% at 50% 55%,#1d2120 0%,#0b0c0c 75%)}
+  .head{padding:0 4vw;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  .head h2{font:800 clamp(34px,4.4vw,60px)/1 Montserrat,sans-serif;text-transform:uppercase;margin-top:12px}
+  .head .hand{transform:rotate(-4deg)}
+
+  .stage{position:relative;height:clamp(300px,36vw,500px);margin-top:50px}
+  .ghost{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(90px,17vw,270px) Montserrat,sans-serif;
+    letter-spacing:-.04em;color:rgba(255,255,255,.05);white-space:nowrap;transition:opacity .3s}
+  .card{position:absolute;top:50%;left:50%;width:min(58vw,820px);aspect-ratio:16/9;border-radius:28px;overflow:hidden;
+    transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s,filter .55s;border:1px solid var(--line);
+    display:grid;place-items:center;cursor:pointer}
+  .card[data-pos="0"]{transform:translate(-50%,-50%) scale(1);z-index:3}
+  .card[data-pos="1"]{transform:translate(-50%,-50%) translateX(58%) scale(.7);z-index:2;opacity:.5;filter:blur(1px) brightness(.7)}
+  .card[data-pos="-1"]{transform:translate(-50%,-50%) translateX(-58%) scale(.7);z-index:2;opacity:.5;filter:blur(1px) brightness(.7)}
+  .card:not([data-pos="0"]) .play,.card:not([data-pos="0"]) .label{opacity:0}
+  .card[data-pos="hide"]{transform:translate(-50%,-50%) scale(.4);opacity:0;z-index:1}
+  .card .play{transform:scale(.9)}
+  .card .label{position:absolute;left:22px;bottom:18px;font-size:13px;color:rgba(255,255,255,.75)}
+  .card .clips{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2.2%;padding:4.5% 0}
+  .card .clip{position:relative;height:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  .card .clip img,.card .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .card .clip video{opacity:0;transition:opacity .35s}
+  .card .clip.live video{opacity:1}
+  .card .clip .v{position:absolute;left:8px;top:8px;font:700 11px Montserrat,sans-serif;background:rgba(0,0,0,.6);padding:4px 9px;border-radius:999px}
+  .card .clip .v b{color:var(--acc)}
+  .nav-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:56px;height:56px;border-radius:50%;
+    font:300 30px/1 Montserrat,sans-serif;color:var(--fg)}
+  .nav-btn:hover{color:var(--acc);border-color:var(--acc)}
+  .prev{left:4vw}.next{right:4vw}
+
+  .info{margin:44px auto 0;width:min(820px,92vw);display:grid;grid-template-columns:1fr auto;gap:12px 30px;align-items:end}
+  .info h3{font:800 30px Montserrat,sans-serif;text-transform:uppercase}
+  .info .niche{color:var(--mute);margin-top:6px}
+  .info .res{grid-column:1/-1;display:flex;gap:12px;align-items:center;font:700 18px Montserrat,sans-serif}
+  .info .res::before{content:"";width:28px;height:2px;background:var(--acc)}
+  .info a{font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);border-bottom:1.5px solid var(--acc);padding-bottom:3px}
+  .dots{display:flex;justify-content:center;gap:10px;margin-top:34px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:#3a3e3c;transition:.3s;cursor:pointer}
+  .dots i.on{background:var(--acc);width:28px;border-radius:5px}
+
+  /* ---------- планшет и телефон ---------- */
+  /* планшет: слева плашка, справа «что я делаю» */
+  @media (max-width:1080px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .hero{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;padding:90px 16px 40px}
+    .big,.role,.figure,.visit{grid-column:1/-1}
+    .big,.role,.dna,.skills,.visit{position:relative;inset:auto;transform:none;left:auto;right:auto;top:auto;bottom:auto}
+    .big{text-align:left}
+    .big h1{font-size:30vw;color:rgba(255,255,255,.1)}
+    .role{margin-top:4px;font-size:12px}
+    .figure{position:relative;inset:auto;height:500px;margin-top:-80px}
+    .person{height:100%}
+    .ring{top:42%;width:440px}
+    .dna,.skills{width:auto;margin-top:-110px;z-index:3}
+    .skills{text-align:left;padding:24px 26px}
+    .skills ul{justify-content:flex-start;max-width:none;margin-left:0}
+    .visit{width:auto;max-width:520px;margin-top:20px}
+    .side{display:none}
+    .card{width:82vw}
+    .card[data-pos="1"],.card[data-pos="-1"]{opacity:0}
+    .nav-btn{top:auto;bottom:-70px;transform:none}
+    .prev{left:16px}.next{right:16px}
+    .stage{height:52vw}
+    .info{grid-template-columns:1fr;margin-top:40px}
+  }
+  /* телефон: всё в одну колонку */
+  @media (max-width:640px){
+    .card{width:86vw}
+    .card .clip:not(:nth-child(2)){display:none}
+    .hero{grid-template-columns:1fr}
+    .figure{height:430px}
+    .ring{width:340px}
+    .figure{height:480px}
+    .person.photo{height:89%;bottom:auto;top:44px}
+    .ring{top:36%}
+    .skills{margin-top:0;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  }
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+  .filters button{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:700 13px Montserrat,sans-serif;color:var(--mute)}
+  .filters button.on{background:var(--acc);border-color:var(--acc);color:#0b0c0c}
+  .wall{columns:4 240px;column-gap:14px;margin-top:24px}
+  .rv{break-inside:avoid;margin-bottom:14px;padding:16px}
+  .rv .proj{font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--acc)}
+  .rv img.real{display:block;width:100%;border-radius:10px;margin-top:10px}
+  .reviews-sec{padding:110px 0 120px;background:#0b0c0c}
+  .reviews-sec .head h2{font:800 clamp(34px,4.4vw,60px)/1 Montserrat,sans-serif;text-transform:uppercase;margin-top:12px}
+  .rbody{padding:0 4vw;max-width:1400px;margin:0 auto}
+  .rsub{margin-top:18px;color:var(--mute);font-size:16px}
+
+  /* ---------- кейсы: сетка ---------- */
+  .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 4vw;margin:44px auto 0;max-width:1400px}
+  .ccard{display:flex;flex-direction:column;overflow:hidden;transition:transform .3s,border-color .3s}
+  .ccard:hover{transform:translateY(-4px);border-color:var(--acc)}
+  .ccov{aspect-ratio:16/9;display:flex;justify-content:center;align-items:center;gap:3%;padding:5% 0}
+  .ccov .clip{position:relative;height:100%;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  .ccov .clip img,.ccov .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ccov .clip video{opacity:0;transition:opacity .35s}
+  .ccov .clip.live video{opacity:1}
+  .ccov .clip .v{position:absolute;left:6px;top:6px;z-index:1;font:700 10px Montserrat,sans-serif;background:rgba(0,0,0,.6);padding:3px 8px;border-radius:999px}
+  .ccov .clip .v b{color:var(--acc)}
+  .cbody{padding:22px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .cbody h3{font:800 26px Montserrat,sans-serif;text-transform:uppercase}
+  .cbody .niche{color:var(--mute)}
+  .cbody .cres{font:600 16px/1.45 Montserrat,sans-serif;margin-top:8px}
+  .cbody .cres b{color:var(--acc);font-weight:800}
+  .cbody .term{font-size:14px;color:var(--mute)}
+  .cbody .more{margin-top:auto;padding-top:14px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+  .ccov .clip .v i{font-style:normal}
+  @media (max-width:760px){.cgrid{grid-template-columns:1fr;padding:0 16px}.cbody{padding:18px}.ccov .clip .v i{display:none}}
+
+  /* ---------- отзывы: подборка ---------- */
+  .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+  .fq{padding:22px;display:flex;flex-direction:column;gap:14px}
+  .fq .proj{font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--acc)}
+  .fq blockquote{font:700 19px/1.35 Montserrat,sans-serif}
+  .fq .ctx{font-size:14px;color:var(--mute);margin-top:-6px}
+  .fq img{display:block;width:100%;border-radius:10px}
+  .fq .shot{margin-top:auto;position:relative}
+  .more-btn{margin-top:26px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:13px 22px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .more-btn:hover{border-color:var(--acc);color:var(--acc)}
+  #allrev{display:none}#allrev.open{display:block}
+  @media (max-width:1000px){.feat{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.feat{grid-template-columns:1fr}.fq blockquote{font-size:17px}}
+
+  /* подпись под именем не заходит под кольцо */
+  .role{z-index:4;max-width:calc(50vw - clamp(420px,40vw,600px)/2 - 4vw - 16px);line-height:1.5;letter-spacing:.16em}
+  @media (max-width:1080px){.role{position:relative;max-width:none}.figure{margin-top:-40px}}
+  @media (max-width:640px){.figure{margin-top:0}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a href="shooting.html">Съёмка под ключ</a><a href="#cases">Кейсы</a><a href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+
+  <div class="big"><h1>ЮЛИЯ</h1></div>
+  <div class="role">Контент-маркетолог · Минск</div>
+
+  <div class="figure">
+  <div class="ring">
+    <svg viewBox="0 0 200 200">
+      <defs><path id="circ" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs>
+      <circle class="orbit" cx="100" cy="100" r="94"/>
+      <circle class="orbit acc" cx="100" cy="100" r="78"/>
+      <text><textPath href="#circ" textLength="538">КОНТЕНТ-МАРКЕТОЛОГ ✦ СТРАТЕГИЯ ✦ ВИДЕО ✦ СЪЁМКА ✦ МОНТАЖ ✦ AI ✦</textPath></text>
+    </svg>
+  </div>
+
+  <div class="person photo">
+    <img src="img/yulia-hero-final.webp" alt="Юлия, контент-маркетолог">
+  </div>
+  </div>
+
+  <div class="dna glass">
+    <h2>Видео, которое
+      <span>продаёт<svg viewBox="0 0 200 14" preserveAspectRatio="none"><path d="M3 9 C 50 2, 120 2, 197 7 M 20 12 C 80 7, 140 8, 190 11" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span>
+    </h2>
+    <div class="nums">
+      <div><b>300–700</b> заявок в месяц без рекламы</div>
+      <div><b>4,3 млн</b> просмотров у одного поста</div>
+      <div><b>×3</b> заявок с того же рекламного трафика</div>
+      <div><b>6 лет</b> в продажах и контенте</div>
+    </div>
+    <p>Идея, съёмка, монтаж и продвижение. Приезжаю со своим светом и звуком, а вы получаете контент, который приводит клиентов.</p>
+    <div class="btns"><a class="btn p" href="#cases">Смотреть кейсы</a><a class="btn s" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Обсудить проект</a></div>
+  </div>
+
+  <div class="skills glass-md">
+    <h3>Что я делаю</h3>
+    <ul>
+      <li>Стратегия</li>
+      <li>Идеи и сценарии</li>
+      <li>Аналитика</li>
+      <li>AI-графика</li>
+      <li>Свет и звук</li>
+      <li>Съёмка под ключ</li>
+      <li>Монтаж Reels</li>
+      <li>Цветокоррекция</li>
+      <li>Рекламные креативы</li>
+    </ul>
+  </div>
+
+  <div class="visit">
+    <span class="hand">свежий кейс →</span>
+    <svg class="arrow" viewBox="0 0 90 70"><path d="M8 6 C 40 4, 66 22, 70 58 M 58 48 L 70 60 L 80 46" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <a class="vcard glass" href="case-aniima.html" style="background:linear-gradient(135deg,rgba(138,117,96,.7),rgba(30,25,20,.7))">
+      <span class="play"></span>
+      <small><b style="font:800 15px Montserrat,sans-serif;color:#fff;display:block">ANIIMA</b>реечные перегородки · смотреть →</small>
+    </a>
+  </div>
+
+  <div class="side"><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">TELEGRAM</a></div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="head">
+    <div><div class="kicker">Кейсы</div><h2>Проекты и результаты</h2></div>
+  </div>
+  <div class="cgrid">
+    <a class="ccard glass" href="case-aniima.html">
+      <span class="ccov" style="background:linear-gradient(135deg,#8a7560,#3b3129 60%,#1a1613)"><span class="clip" data-v="video/aniima-ba-1.mp4"><img src="img/cover-aniima-1.webp" alt="" loading="lazy"><span class="v"><b>2,1 млн</b><i> просмотров</i></span></span><span class="clip" data-v="video/aniima-ba-2.mp4"><img src="img/cover-aniima-2.webp" alt="" loading="lazy"><span class="v"><b>1,7 млн</b><i> просмотров</i></span></span><span class="clip" data-v="video/aniima-ba-3.mp4"><img src="img/cover-aniima-3.webp" alt="" loading="lazy"><span class="v"><b>959 тыс</b><i> просмотров</i></span></span></span>
+      <span class="cbody"><h3>ANIIMA</h3><span class="niche">Реечные перегородки для зонирования пространства</span><span class="cres"><b>300–700 заявок в месяц</b> из комментариев и директа, без рекламы. Подписчики: 12,5 → 41,4 тыс</span><span class="term">2 года, сотрудничество продолжается</span><span class="more">Смотреть кейс →</span></span>
+    </a>
+    <a class="ccard glass" href="case-aquablast.html">
+      <span class="ccov" style="background:linear-gradient(135deg,#4f7480,#1e3238 60%,#0f181b)"><span class="clip" data-v="video/aquablast-reel-1.mp4"><img src="img/cover-aquablast-1.webp" alt="" loading="lazy"><span class="v"><b>251 тыс</b><i> просмотров</i></span></span><span class="clip" data-v="video/aquablast-reel-3.mp4"><img src="img/cover-aquablast-2.webp" alt="" loading="lazy"><span class="v"><b>215 тыс</b><i> просмотров</i></span></span><span class="clip" data-v="video/aquablast-reel-2.mp4"><img src="img/cover-aquablast-3.webp" alt="" loading="lazy"><span class="v"><b>137 тыс</b><i> просмотров</i></span></span></span>
+      <span class="cbody"><h3>AQUABLAST</h3><span class="niche">Установки гидроабразивной очистки · СНГ и Европа</span><span class="cres"><b>87 заявок</b> от трёх роликов без рекламы. Подписчики в русскоязычном аккаунте: ×8,8</span><span class="term">6 месяцев</span><span class="more">Смотреть кейс →</span></span>
+    </a>
+    <a class="ccard glass" href="case-zeus-auto.html">
+      <span class="ccov" style="background:linear-gradient(135deg,#4a5662,#1d2329 60%,#0f1215)"><span class="clip" data-v="video/zeus-ad-1.mp4"><img src="img/cover-zeus-1.webp" alt="" loading="lazy"></span><span class="clip" data-v="video/zeus-ad-2.mp4"><img src="img/cover-zeus-2.webp" alt="" loading="lazy"></span><span class="clip" data-v="video/zeus-ad-3.mp4"><img src="img/cover-zeus-3.webp" alt="" loading="lazy"></span></span>
+      <span class="cbody"><h3>ZEUS AUTO</h3><span class="niche">Пригон авто из Китая</span><span class="cres"><b>×3 заявок</b> с того же рекламного трафика после упаковки профиля и новых креативов</span><span class="term">8 месяцев</span><span class="more">Смотреть кейс →</span></span>
+    </a>
+    <a class="ccard glass" href="case-bogemica.html">
+      <span class="ccov" style="background:linear-gradient(135deg,#9a5a6c,#4a2532 60%,#1d1015)"><span class="clip" data-v="video/bogemica-costume-1.mp4"><img src="img/cover-bogemica-1.webp" alt="" loading="lazy"></span><span class="clip" data-v="video/bogemica-costume-2.mp4"><img src="img/cover-bogemica-2.webp" alt="" loading="lazy"></span><span class="clip" data-v="video/bogemica-costume-3.mp4"><img src="img/cover-bogemica-3.webp" alt="" loading="lazy"></span></span>
+      <span class="cbody"><h3>BOGEMICA</h3><span class="niche">Пошив сценических костюмов · рынок Японии</span><span class="cres"><b>Выход на рынок Японии:</b> контент на японском и изделия на AI-моделях вместо fashion-съёмок</span><span class="term">2 месяца</span><span class="more">Смотреть кейс →</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="reviews-sec" id="reviews">
+  <div class="head"><div><div class="kicker">Отзывы</div><h2>Что говорят клиенты</h2></div></div>
+  <div class="rbody">
+    <p class="rsub">Живые скрины переписок: имена и аватарки других людей скрыты.</p>
+    <div class="feat">
+      <figure class="fq glass"><span class="proj">AQUABLAST</span><blockquote>«31 заявка за сегодня с этих крео. У меня 31 заявка обычно за дней 5–6»</blockquote><figcaption class="ctx">владелец о новых рекламных креативах</figcaption><span class="shot"><img src="img/reviews/aquablast-otzyv-4.webp" alt="Скрин переписки: AQUABLAST" loading="lazy"></span></figure>
+      <figure class="fq glass"><span class="proj">ANIIMA</span><blockquote>«Ничего себе сколько заявок»</blockquote><figcaption class="ctx">команда ANIIMA после выхода ролика</figcaption><span class="shot"><img src="img/reviews/aniima-zayavki.webp" alt="Скрин переписки: ANIIMA" loading="lazy"></span></figure>
+      <figure class="fq glass"><span class="proj">ZEUS AUTO</span><blockquote>«Те рекламные креативы, которые ты мне отправляла, хорошо работали»</blockquote><figcaption class="ctx">админ ZEUS AUTO о креативах</figcaption><span class="shot"><img src="img/reviews/zeus-kreativy-1-short.webp" alt="Скрин переписки: ZEUS AUTO" loading="lazy"></span></figure>
+      <figure class="fq glass"><span class="proj">AQUABLAST</span><blockquote>«Эти видосики для рекламы — просто огненный огонь, очень сильно подняли кол-во заявок»</blockquote><figcaption class="ctx">владелец о креативах</figcaption><span class="shot"><img src="img/reviews/aquablast-otzyv-2.webp" alt="Скрин переписки: AQUABLAST" loading="lazy"></span></figure>
+      <figure class="fq glass"><span class="proj">BOGEMICA</span><blockquote>«С нашей Юлей можно сниматься и сниматься, кайфовать от процесса и наслаждаться потом результатом!»</blockquote><figcaption class="ctx">команда BOGEMICA о съёмках</figcaption><span class="shot"><img src="img/reviews/bogemica-otzyv-2.webp" alt="Скрин переписки: BOGEMICA" loading="lazy"></span></figure>
+      <figure class="fq glass"><span class="proj">ANIIMA</span><blockquote>«Рилс на пол-ляма залетел»</blockquote><figcaption class="ctx">команда ANIIMA</figcaption><span class="shot"><img src="img/reviews/aniima-pol-lyama.webp" alt="Скрин переписки: ANIIMA" loading="lazy"></span></figure>
+    </div>
+    <button class="more-btn" id="morerev">Все скрины переписок (26) ↓</button>
+    <div id="allrev">
+      <div class="filters" id="filters">
+        <button class="on" data-p="all">Все</button>
+        <button data-p="aniima">ANIIMA</button>
+        <button data-p="zeus">ZEUS AUTO</button>
+        <button data-p="bogemica">BOGEMICA</button>
+        <button data-p="aqua">AQUABLAST</button>
+      </div>
+      <div class="wall" id="wall"></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-sec" style="padding-top:0">
+  <div class="rbody">
+    <div class="fq glass" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:30px">
+      <div><h2 style="font:800 clamp(26px,3vw,40px)/1.1 Montserrat,sans-serif;text-transform:uppercase">Обсудим ваш проект?</h2><p style="color:#b9bdb9;margin-top:10px">Напишите пару слов о бизнесе и задаче, и я предложу, с чего начать.</p></div>
+      <a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a>
+    </div>
+    <p style="margin-top:40px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.ccard').forEach(el => {
+    el.addEventListener('mouseenter', () => el.querySelectorAll('.clip').forEach(cp => {
+      let v = cp.querySelector('video'); if (!v) { v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata'; v.src = cp.dataset.v; cp.appendChild(v); }
+      v.play().then(() => cp.classList.add('live')).catch(() => {}); }));
+    el.addEventListener('mouseleave', () => el.querySelectorAll('.clip').forEach(cp => { cp.classList.remove('live'); const v = cp.querySelector('video'); if (v) v.pause(); }));
+  });
+  document.getElementById('morerev').onclick = e => { const box = document.getElementById('allrev'); box.classList.toggle('open'); e.target.textContent = box.classList.contains('open') ? 'Свернуть ↑' : 'Все скрины переписок (26) ↓'; };
+
+  // отзывы: [проект, название, картинка]
+  const reviews = [
+    ['aqua','AQUABLAST','aquablast-otzyv-4'],['aniima','ANIIMA','aniima-zayavki'],['zeus','ZEUS AUTO','zeus-kreativy-1-short'],['bogemica','BOGEMICA','bogemica-otzyv-1'],
+    ['aqua','AQUABLAST','aquablast-otzyv-2'],['aniima','ANIIMA','aniima-video'],['zeus','ZEUS AUTO','zeus-kreativy-2'],['bogemica','BOGEMICA','bogemica-otzyv-2'],
+    ['aqua','AQUABLAST','aquablast-otzyv-5'],['aniima','ANIIMA','aniima-pol-lyama'],['zeus','ZEUS AUTO','zeus-kreativy-3'],['bogemica','BOGEMICA','bogemica-otzyv-3'],
+    ['aqua','AQUABLAST','aquablast-otzyv-1'],['aniima','ANIIMA','aniima-storitell'],['zeus','ZEUS AUTO','zeus-vladelec'],['bogemica','BOGEMICA','bogemica-otzyv-4'],
+    ['aqua','AQUABLAST','aquablast-otzyv-3'],['aniima','ANIIMA','aniima-video-otzyv'],['bogemica','BOGEMICA','bogemica-otzyv-5'],
+    ['aqua','AQUABLAST','aquablast-otzyv-6'],['aniima','ANIIMA','aniima-molodec'],['bogemica','BOGEMICA','bogemica-otzyv-6'],
+    ['aqua','AQUABLAST','aquablast-otzyv-7'],['bogemica','BOGEMICA','bogemica-otzyv-7'],
+    ['aqua','AQUABLAST','aquablast-otzyv-8'],['aqua','AQUABLAST','aquablast-otzyv-9']
+  ];
+  const wall = document.getElementById('wall');
+  wall.innerHTML = reviews.map(([key, name, f]) =>
+    '<div class="rv glass" data-p="' + key + '"><div class="proj">' + name + '</div><img class="real" src="img/reviews/' + f + '.webp" alt="Отзыв клиента ' + name + '" loading="lazy"></div>').join('');
+  wall.querySelectorAll('img.real').forEach(im => im.addEventListener('load', () => im.style.maxWidth = Math.round(im.naturalWidth * .6) + 'px'));
+  document.querySelectorAll('#filters button').forEach(btn => btn.onclick = () => {
+    document.querySelectorAll('#filters button').forEach(x => x.classList.toggle('on', x === btn));
+    wall.querySelectorAll('.rv').forEach(r => r.style.display = btn.dataset.p === 'all' || r.dataset.p === btn.dataset.p ? '' : 'none');
+  });
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

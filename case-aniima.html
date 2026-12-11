@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Кейс ANIIMA: 300–700 заявок в месяц из комментариев и директа, рост с 12,5 до 41,4 тыс подписчиков.">
+<meta property="og:title" content="Кейс ANIIMA · Юлия, контент-маркетолог">
+<meta property="og:description" content="Кейс ANIIMA: 300–700 заявок в месяц из комментариев и директа, рост с 12,5 до 41,4 тыс подписчиков.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/yulia-hero-final.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0c'/%3E%3Ctext x='29' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23f1f1ee' text-anchor='middle'%3E%D0%AE%3C/text%3E%3Ccircle cx='51' cy='44' r='5' fill='%23a6ff3c'/%3E%3C/svg%3E">
+<title>Кейс ANIIMA · Юлия, контент-маркетолог</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Onest:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0c; --fg:#f1f1ee; --mute:#8b8f8c; --line:rgba(255,255,255,.1);
+    --glass:rgba(28,30,30,.55); --acc:#a6ff3c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:Onest,sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  .glass{background:var(--glass);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hand{font:600 26px/1.1 Caveat,cursive;color:var(--acc)}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .kicker{font:800 13px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+  h2{font:800 clamp(30px,3.6vw,48px)/1.05 Montserrat,sans-serif;text-transform:uppercase;margin-top:10px}
+  section{padding:90px 0 0}
+  .note{font-size:12px;color:#6c716e}
+  .todo{color:#5d625f}
+
+  .play{width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent)}
+  .play::after{content:"";border-left:16px solid #0b0c0c;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .media{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px;border:1px solid var(--line)}
+  .media small{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75)}
+  .views{position:absolute;top:12px;left:12px;font:700 12px Montserrat,sans-serif;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .views b{color:var(--acc)}
+
+  /* шапка */
+  nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw}
+  nav .logo{font:900 20px Montserrat,sans-serif}
+  nav .logo i{font-style:normal;color:var(--acc)}
+  nav .links{display:flex;gap:32px;font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+  nav .links a:hover,nav .links a.on{color:var(--fg)}
+  nav .cta{border:1.5px solid var(--acc);color:var(--acc);padding:11px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+
+  /* первый экран кейса */
+  .top{position:relative;padding:130px 0 0;overflow:hidden;
+    background:radial-gradient(ellipse 60% 70% at 70% 30%,#2a2f33 0%,#121415 50%,#0b0c0c 80%)}
+  .top .ghost{position:absolute;top:60px;right:-2vw;font:900 clamp(140px,26vw,420px)/.8 Montserrat,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.05);pointer-events:none}
+  .crumbs{font-size:13px;color:var(--mute)}
+  .crumbs a:hover{color:var(--acc)}
+  .topgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;margin-top:26px;position:relative}
+  .top h1{font:900 clamp(56px,8vw,120px)/.9 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+  .top .niche{font:700 18px Montserrat,sans-serif;color:var(--mute);margin-top:14px;text-transform:uppercase;letter-spacing:.12em}
+  .top .lead{max-width:560px;margin-top:22px;font-size:18px;line-height:1.42;color:#c3c7c3}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+  .tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px}
+  .tags span:first-child{border-color:var(--acc);color:var(--acc)}
+  .main-res{padding:28px;position:relative}
+  .main-res b{display:block;font:900 92px/1 Montserrat,sans-serif;color:var(--acc)}
+  .main-res span:not(.hand){font:700 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .main-res .hand{position:absolute;top:-38px;right:8px;transform:rotate(-5deg)}
+  .hero-video{aspect-ratio:16/9;margin-top:50px;background:linear-gradient(135deg,#4a5662,#1d2329 55%,#0f1215)}
+
+  /* цифры */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .stat{padding:22px 22px 20px}
+  .stat b{display:block;font:800 40px Montserrat,sans-serif}
+  .stat b.acc{color:var(--acc)}
+  .stat span{font-size:14px;color:var(--mute)}
+
+  /* задача и решение */
+  .task{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}
+  .task p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .steps{display:grid;gap:14px}
+  .step{padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+  .step i{font:900 30px Montserrat,sans-serif;font-style:normal;color:var(--acc);line-height:1}
+  .step h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .step p{color:#b9bdb9;margin-top:6px;line-height:1.4;font-size:15px}
+
+  /* рилсы */
+  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .reel{aspect-ratio:9/16}
+  .pair{display:grid;grid-template-columns:300px 140px 1fr;align-items:center;gap:10px;margin-top:40px}
+  .pair .arrow{text-align:center}
+  .pair .arrow svg{width:120px;height:60px}
+  .review{padding:22px;max-width:440px}
+  .review .bubble{background:#1f2322;border-radius:16px 16px 16px 4px;padding:12px 14px;margin-bottom:10px;width:fit-content}
+  .review .bubble.me{background:color-mix(in srgb,var(--acc) 22%,#1f2322);border-radius:16px 16px 4px 16px;margin-left:auto}
+  .review .line{height:9px;border-radius:5px;background:#3a3f3d;margin:6px 0}
+  .review .who{font:700 13px Montserrat,sans-serif;color:var(--mute);margin-bottom:12px}
+
+  /* стили монтажа */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+  .tabs button{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+  .tabs button.on{background:var(--acc);border-color:var(--acc);color:#0b0c0c}
+  .style-body{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;margin-top:24px;align-items:start}
+  .style-body .desc{padding:24px}
+  .style-body .desc h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .style-body .desc p{color:#b9bdb9;line-height:1.42;margin-top:10px}
+  .style-body .desc ul{list-style:none;margin-top:16px}
+  .style-body .desc li{padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+  .style-body .desc li::before{content:"✦ ";color:var(--acc)}
+  .style-reels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+
+  /* горизонтальные */
+  .hgrid{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:34px}
+  .hgrid .side{display:grid;gap:14px}
+  .hv{aspect-ratio:16/9}
+
+  /* результат */
+  .result{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .table{padding:10px 24px}
+  .row{display:grid;grid-template-columns:1.4fr .8fr auto .8fr;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .row:last-child{border-bottom:0}
+  .row .was{color:var(--mute);text-align:right}
+  .row.res{grid-template-columns:1fr auto}
+  .row .now{font:800 20px Montserrat,sans-serif;color:var(--acc)}
+  .row em{font-style:normal;color:var(--acc)}
+  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+  .shot-img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .shot-fig{margin:0}
+  .rec-wrap{position:relative}
+  .shot-fig .rec-tag{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.7);color:#fff;padding:5px 10px;border-radius:999px}
+  .shot-fig figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .shot{aspect-ratio:9/16;background:linear-gradient(180deg,#1a1d1c,#121414);display:grid;place-items:center;text-align:center;padding:16px}
+
+  /* призыв */
+  .cta-block{margin-top:110px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;
+    background:radial-gradient(ellipse 70% 120% at 0% 0%,color-mix(in srgb,var(--acc) 16%,transparent),transparent 60%),var(--glass)}
+  .cta-block h2{margin:0}
+  .cta-block p{color:#b9bdb9;margin-top:12px;font-size:17px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:15px 22px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+  .btn.p{background:var(--acc);color:#0b0c0c}
+  .btn.s{border:1px solid rgba(255,255,255,.25)}
+
+  .next{position:relative;display:block;margin-top:90px;padding:70px 0;border-top:1px solid var(--line);overflow:hidden}
+  .next .ghost{font:900 clamp(80px,15vw,230px)/.8 Montserrat,sans-serif;letter-spacing:-.04em;color:rgba(255,255,255,.06);transition:color .3s}
+  .next:hover .ghost{color:color-mix(in srgb,var(--acc) 40%,transparent)}
+  .next .lbl{position:absolute;top:30px;left:0}
+  footer{padding:30px 0 50px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    nav .links{display:none}
+    nav{padding:18px 16px}
+    .topgrid,.task,.style-body,.hgrid,.result,.cta-block{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .reels{grid-template-columns:1fr 1fr}
+    .pair{grid-template-columns:1fr}
+    .pair .reel{max-width:280px}
+    .pair .arrow svg{transform:rotate(90deg)}
+    .main-res .hand{position:static;display:block;margin-bottom:6px}
+    .cta-block{padding:30px 22px}
+    section{padding-top:70px}
+  }
+
+  /* герой-видео: YouTube грузится только по клику */
+  .yt{cursor:pointer;background:#0f1110}
+  .yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transition:filter .3s}
+  .yt:hover img{filter:brightness(.95)}
+  .yt .play{position:relative;z-index:1;width:84px;height:84px;border:0;cursor:pointer}
+  .yt .play::after{border-left-width:24px;border-top-width:15px;border-bottom-width:15px;margin-left:6px}
+  .yt small{z-index:1}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* ролик и серия отзывов о нём */
+  .pair .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .pair .reel .views{z-index:1}
+  .rstack{display:grid;gap:14px;max-width:380px}
+  /* отзывы */
+  .rshot{display:block;max-width:100%;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .rwall{columns:3 280px;column-gap:14px;margin-top:34px}
+  .rwall figure{break-inside:avoid;margin:0 0 14px;padding:12px}
+  .rwall img{display:block;width:100%;border-radius:10px}
+  .rwall figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+  /* aniima: форматы, площадки, система */
+  .formats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+  .fmt{padding:24px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
+  .fmt .reel{aspect-ratio:9/16}
+  .fmt h3{font:800 20px Montserrat,sans-serif;text-transform:uppercase}
+  .fmt p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .fmt .hit{display:inline-block;margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--acc)}
+  .platforms{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .platforms span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:rgba(255,255,255,.04)}
+  .rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .rhythm div{padding:22px}
+  .rhythm b{display:block;font:800 26px Montserrat,sans-serif;color:var(--acc)}
+  .rhythm span{font-size:14px;color:#b9bdb9}
+  .system{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;margin-top:34px;padding:28px}
+  .system img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+  .system p{color:#b9bdb9;line-height:1.42}
+  .main-res small{display:block;font:700 15px Montserrat,sans-serif;color:var(--mute);margin-bottom:4px}
+  @media (max-width:900px){
+    .formats,.system{grid-template-columns:1fr}
+    .rhythm{grid-template-columns:1fr}
+    .fmt{grid-template-columns:110px 1fr}
+  }
+
+  /* v2: иконки площадок, задачи, работа, база, форматы, доказательство */
+  .plat{display:flex;gap:10px;flex-wrap:wrap}
+  .plat span{width:46px;height:46px;border-radius:13px;background:rgba(255,255,255,.06);border:1px solid var(--line);display:grid;place-items:center}
+  .plat i{width:22px;height:22px;background:var(--fg);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+  .stat .plat{margin-bottom:12px;display:grid;grid-template-columns:repeat(3,34px);gap:8px}
+  .stat .plat span{width:34px;height:34px;border-radius:10px}
+  .stat .plat i{width:16px;height:16px}
+  .ask{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  .ask p.big{font-size:20px;line-height:1.4;margin-top:22px;font-weight:500}
+  .spec{margin-top:24px;padding:22px 24px;border-left:3px solid var(--acc)}
+  .spec b{display:block;font:800 13px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+  .spec p{color:#c3c7c3;line-height:1.42}
+  .goals{display:grid;gap:14px}
+  .goal{padding:22px 24px}
+  .goal h3{font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .goal p{color:#b9bdb9;margin-top:8px;line-height:1.4;font-size:15px}
+  .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px;margin-top:34px}
+  .db{display:grid;grid-template-columns:1.45fr .55fr;gap:14px;margin-top:34px;align-items:start}
+  .db img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .db .txt{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:26px}
+  .db .txt p{color:#c3c7c3;line-height:1.45}
+  .fmt-media{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .fmt-media .media{aspect-ratio:9/16}
+  .fmt-media.car .media{aspect-ratio:3/4}
+  .fmt-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fmt-media .views{z-index:1;pointer-events:none}
+  .proof{display:grid;grid-template-columns:240px 240px 120px 1fr;gap:14px;align-items:center;margin-top:34px}
+  .proof .reel{aspect-ratio:9/16}
+  .proof .reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .proof figure{margin:0}
+  .proof figure img{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+  .proof figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+  .proof .arrow{text-align:center}
+  .proof .arrow svg{width:110px;height:56px}
+  @media (max-width:900px){
+    .ask,.db,.db .txt{grid-template-columns:1fr}
+    .proof{grid-template-columns:1fr 1fr}
+    .proof .arrow{grid-column:1/-1}
+    .proof .arrow svg{transform:rotate(90deg)}
+    .proof .rstack{grid-column:1/-1}
+    .fmt-media{grid-template-columns:1fr 1fr}
+  }
+  /* видео-отзывы клиентов */
+  .vrev{display:grid;grid-template-columns:280px 1fr 280px;gap:24px;align-items:center;margin-top:34px}
+  .vrev .reel{aspect-ratio:9/16;background:#000}
+  .vrev video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .vrev .views{z-index:1;pointer-events:none}
+  .vmid{display:grid;gap:12px;justify-items:center;text-align:center}
+  .vmid .rshot{max-width:420px}
+  @media (max-width:900px){
+    .vrev{grid-template-columns:1fr 1fr}
+    .vmid{grid-column:1/-1;order:3}
+  }
+  /* рекламные креативы */
+  .scope-note{margin-top:14px;padding:12px 16px;border-left:3px solid var(--acc);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0;color:#c3c7c3;font-size:15px;max-width:640px}
+  .ads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:900px}
+  .ads .reel{aspect-ratio:9/16;background:#000}
+  .ads video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ads .tag{position:absolute;top:12px;left:12px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  @media (max-width:900px){ .ads{grid-template-columns:1fr 1fr} }
+  /* результат: крупные показатели и сравнение профиля */
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .kpi{padding:30px 28px}
+  .kpi b{display:block;font:900 clamp(32px,3.6vw,52px)/1 Montserrat,sans-serif;color:var(--acc);letter-spacing:-.02em;white-space:nowrap}
+  .kpi span{display:block;margin-top:12px;font-size:16px;color:#c3c7c3}
+  .compare{display:grid;grid-template-columns:minmax(0,300px) auto minmax(0,300px);justify-content:center;align-items:center;gap:30px;margin-top:40px}
+  .cmp-mid{text-align:center;display:grid;justify-items:center;gap:6px}
+  .cmp-mid b{font:900 56px/1 Montserrat,sans-serif;color:var(--acc)}
+  .cmp-mid svg{width:120px;height:40px}
+  @media (max-width:900px){
+    .kpis{grid-template-columns:1fr}
+    .compare{grid-template-columns:1fr 1fr;gap:14px}
+    .cmp-mid{grid-column:1/-1;order:-1}
+  }
+  /* AI-обработка: видео из фото и очистка фото до/после */
+  .ba{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);--p:50%;user-select:none}
+  .ba .layer{position:absolute;inset:0;display:grid;place-items:center}
+  .ba .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ba .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);transform:translateX(-1px);pointer-events:none}
+  .ba .handle::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--acc);color:#0b0c0c;display:grid;place-items:center;font:800 14px Montserrat,sans-serif}
+  .ba .btag{position:absolute;top:10px;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px;pointer-events:none}
+  .ba .btag.l{left:10px}.ba .btag.r{right:10px;color:var(--acc)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+  .ba .ph{font-size:12px;color:rgba(255,255,255,.6)}
+  /* карусель: листаемые слайды */
+  .cs{position:relative;margin-top:34px}
+  .cs-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none}
+  .cs-track::-webkit-scrollbar{display:none}
+  .cs-track{align-items:flex-start}
+  .cs-track img{flex:none;width:min(340px,78vw);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:start;border:1px solid var(--line)}
+  .cs-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:50px;height:50px;border-radius:50%;
+    background:rgba(15,16,16,.75);border:1px solid var(--line);color:var(--fg);font:300 28px/1 Montserrat,sans-serif;backdrop-filter:blur(8px)}
+  .cs-btn:hover{color:var(--acc);border-color:var(--acc)}
+  .cs-btn.cs-prev{left:-14px}.cs-btn.cs-next{right:-14px}
+  .cs-count{margin-top:14px;font:700 14px Montserrat,sans-serif;color:var(--mute)}
+  .cs-count .hand{font-size:22px;margin-left:6px}
+  @media (max-width:900px){ .cs-btn{display:none} }
+  /* AI: карточки видео и очистки */
+  .ai-video,.ai-clean{padding:20px}
+  .ai-video .reel{aspect-ratio:9/16;background:#000}
+  .ai-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ai-video .tag{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;font:800 11px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.08em;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px}
+  .ai3 h3{font:800 18px Montserrat,sans-serif;text-transform:uppercase;margin-top:16px}
+  .ai-clean h3{margin-top:0}
+  .ai3 p{color:#b9bdb9;line-height:1.42;margin-top:10px;font-size:15px}
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+
+  /* AI v4: узкая колонка с видео, справа два горизонтальных ползунка друг под другом */
+  .ai3{display:grid;grid-template-columns:.37fr .63fr;gap:14px;margin-top:34px;max-width:940px}
+  .ai3 .ai-video{display:flex;flex-direction:column;gap:16px;padding:20px}
+  .ai3 .ai-video .reel{order:-1}
+  .ai3 .ai-video h3{margin-top:0}
+  .ai3 .ai-txt .hand{display:block;margin-top:12px}
+  .ai3 .ba-grid{grid-template-columns:1fr}
+  .ai3 .ba-grid .ba{aspect-ratio:16/9}
+  @media (max-width:900px){
+    .ai3{grid-template-columns:1fr}
+    .ai3 .ai-video .reel{max-width:260px}
+  }
+
+  /* маркер на скринах */
+  .hl{position:relative;display:block}
+  .hl i{position:absolute;background:var(--acc);opacity:.55;mix-blend-mode:multiply;border-radius:3px;pointer-events:none}
+  .best{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+  .best figure{margin:0}
+  .best img{display:block;width:100%;aspect-ratio:589/1120;object-fit:cover;object-position:top;border-radius:12px}
+  .best figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.35}
+  .best figcaption b{color:var(--fg)}
+  .wins{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  @media (max-width:900px){.best{grid-template-columns:1fr 1fr}.wins{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav>
+    <a class="logo" href="index.html">ЮЛИЯ<i>.</i></a>
+    <div class="links"><a href="about.html">Обо мне</a><a href="shooting.html">Съёмка под ключ</a><a class="on" href="index.html#cases">Кейсы</a><a href="services.html">Услуги</a></div>
+    <a class="cta" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Связаться</a>
+  </nav>
+  <div class="ghost">ANIIMA</div>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> / <a href="index.html#cases">Кейсы</a> / ANIIMA</div>
+    <div class="topgrid">
+      <div>
+        <h1>ANIIMA</h1>
+        <div class="niche">Реечные перегородки для зонирования пространства</div>
+        <p class="lead">Производство реечных перегородок в Могилёве. Работа по всей Беларуси с частными клиентами и бизнесом. Я снимаю объекты в Минске, где компания устанавливает перегородки.</p>
+        <div class="tags"><span>Ведение под ключ</span><span>Reels</span><span>Сценарии и озвучка</span><span>B2C + B2B</span><span>Узкая ниша</span></div>
+      </div>
+      <div class="main-res glass">
+        <span class="hand">главный результат ↓</span>
+        <small>из комментариев и директа</small>
+        <b style="white-space:nowrap;font-size:clamp(48px,6vw,80px)">300–700</b>
+        <span>заявок в месяц без рекламы</span>
+      </div>
+    </div>
+    <div class="media hero-video yt" data-id="CkTkImWcCjA">
+      <img src="https://i.ytimg.com/vi/CkTkImWcCjA/maxresdefault.jpg" alt="Горизонтальный ролик ANIIMA">
+      <button class="play" aria-label="Смотреть видео"></button>
+      <small>горизонтальный ролик ANIIMA · YouTube</small>
+    </div>
+    <div class="stats">
+      <div class="stat glass"><b class="acc">×3,3</b><span>рост подписчиков: с 12,5 до 41,4 тыс</span></div>
+      <div class="stat glass"><b>1,3 млн</b><span>просмотров за последние 30 дней</span></div>
+      <div class="stat glass"><b>200–250</b><span>переходов на сайт в месяц по UTM-меткам</span></div>
+      <div class="stat glass"><b>4,3 млн</b><span>просмотров у лучшей публикации (карусель)</span></div>
+      <div class="stat glass"><b>2 года</b><span>сотрудничества</span></div>
+      <div class="stat glass">
+        <div class="plat">
+          <span title="Instagram"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/instagram.svg)"></i></span>
+          <span title="TikTok"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/tiktok.svg)"></i></span>
+          <span title="YouTube"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/youtube.svg)"></i></span>
+          <span title="ВКонтакте"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/vk.svg)"></i></span>
+          <span title="Facebook"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/facebook.svg)"></i></span>
+          <span title="Telegram"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)"></i></span>
+        </div>
+        <span>контент каждый день</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="ask">
+    <div>
+      <div class="kicker">Старт</div>
+      <h2>Запрос клиента</h2>
+      <p class="big">Нужен был специалист, который комплексно закроет весь контент: сценарии, съёмки, монтаж, публикации и аналитику.</p>
+      <div class="spec glass">
+        <b>Специфика проекта</b>
+        <p>Очень узкая ниша. Реечные перегородки ищет небольшая аудитория, поэтому контент должен точно попадать в неё и выделять бренд среди других производителей.</p>
+      </div>
+    </div>
+    <div>
+      <div class="kicker">Цели</div>
+      <h2>Задачи проекта</h2>
+      <div class="goals" style="margin-top:22px">
+        <div class="goal glass"><h3>Захват ниши</h3><p>Вывести бренд в топ визуального поиска в Instagram и TikTok среди производителей перегородок.</p></div>
+        <div class="goal glass"><h3>Визуализация</h3><p>Донести ценность зонирования через понятные кейсы «до/после», сняв возражения по цене.</p></div>
+        <div class="goal glass"><h3>Органический трафик</h3><p>Привлекать клиентов через контент без больших вложений в рекламу.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Процесс</div>
+    <h2>Работа над проектом</h2>
+    <div class="work">
+      <div class="step glass"><i>01</i><div><h3>SMM-стратегия</h3><p>Сценарии под алгоритмы Reels и TikTok с фокусом на охват и целевые сохранения. Отдельное направление для B2B.</p></div></div>
+      <div class="step glass"><i>02</i><div><h3>Контент</h3><p>От идеи и выезда на объекты по Минску до финального монтажа с динамикой, которая заставляет досмотреть ролик до конца. Reels, карусели и сторис в едином стиле бренда.</p></div></div>
+      <div class="step glass"><i>03</i><div><h3>Сценарии и озвучка</h3><p>Сценарии для разговорных роликов и их озвучка.</p></div></div>
+      <div class="step glass"><i>04</i><div><h3>AI-обработка</h3><p>Удаление лишних деталей с фото и короткие AI-видео из фотографий.</p></div></div>
+      <div class="step glass"><i>05</i><div><h3>Систематизация</h3><p>Все исходники хранятся на Яндекс.Диске, а в Notion выстроена система: навигация по материалам и аналитика, понятная всей команде.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Итоги</div>
+    <h2>Результат</h2>
+    <div class="kpis">
+      <div class="kpi glass"><b>300–700</b><span>заявок в месяц из комментариев и директа, без рекламы</span></div>
+      <div class="kpi glass"><b>50%</b><span>комментариев под роликами — запросы цены, то есть готовые заявки</span></div>
+      <div class="kpi glass"><b>200–250</b><span>переходов на сайт в месяц по UTM-меткам</span></div>
+    </div>
+    <div class="kpis" style="margin-top:14px">
+      <div class="kpi glass"><b>+28,9 тыс</b><span>новых подписчиков: с 12,5 до 41,4 тыс</span></div>
+      <div class="kpi glass"><b>700–900 тыс</b><span>человек в месяц видят контент (охват)</span></div>
+      <div class="kpi glass"><b>1,3 млн</b><span>просмотров за последние 30 дней: один человек может посмотреть несколько роликов</span></div>
+    </div>
+    <div class="compare">
+        <figure class="shot-fig rec"><div class="rec-wrap"><img class="shot-img" src="img/aniima-profil-do-rekonstrukciya.webp?v=3" alt="Реконструкция: профиль ANIIMA при 12,5 тыс подписчиков"><span class="rec-tag">реконструкция</span></div><figcaption>профиль до: 12,5 тыс (реконструкция по старой ленте)</figcaption></figure>
+      <div class="cmp-mid"><b>×3,3</b><span class="hand">рост подписчиков</span><svg viewBox="0 0 120 40"><path d="M6 20 C 40 6, 80 34, 112 18 M 100 10 L 113 18 L 101 28" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <figure class="shot-fig"><img class="shot-img" style="aspect-ratio:471/836;object-fit:cover;object-position:top" src="img/aniima-profil-seichas-2.webp" alt="Профиль ANIIMA сейчас: 41,4 тыс подписчиков"><figcaption>профиль сейчас</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Статистика</div>
+    <h2>Лучшие публикации</h2>
+    <p class="sub">Залёт публикации означал шквал заявок: каждый такой ролик приводил поток сообщений в директ, а половина комментариев под ним — запросы цены. Ниже статистика из Instagram.</p>
+    <div class="best">
+      <figure><span class="hl"><img src="img/aniima-stat-karusel-4-3mln.webp" alt="Статистика карусели: 4,39 млн просмотров" loading="lazy"><i style="left:26.8%;top:41.1%;width:8%;height:2.7%"></i><i style="left:7.1%;top:75.3%;width:13.2%;height:3.5%"></i></span><figcaption>Карусель: <b>4,39 млн</b> просмотров, 146 комментариев, 3,6 тыс. переходов в профиль</figcaption></figure>
+      <figure><span class="hl"><img src="img/aniima-stat-parametry-2-1mln.webp" alt="Статистика ролика «Параметры перегородки»: 2,17 млн просмотров" loading="lazy"><i style="left:30.2%;top:65%;width:9.8%;height:2.9%"></i><i style="left:3.7%;top:95.7%;width:92.5%;height:2.7%"></i></span><figcaption>«Параметры перегородки»: <b>2,17 млн</b>, 605 комментариев, 1 973 действия в профиле (с продвижением)</figcaption></figure>
+      <figure><span class="hl"><img src="img/aniima-stat-skolko-stoit-2mln.webp" alt="Статистика ролика «Сколько стоит перегородка?»: 2,06 млн просмотров" loading="lazy"><i style="left:25.5%;top:56.8%;width:10.5%;height:2.9%"></i><i style="left:3.7%;top:92.7%;width:92.5%;height:2.7%"></i></span><figcaption>«Сколько стоит перегородка?»: <b>2,06 млн</b>, 259 комментариев, 2 049 действий в профиле</figcaption></figure>
+      <figure><span class="hl"><img src="img/aniima-stat-demontazh-1-3mln.webp" alt="Статистика ролика «Демонтаж потолка»: 1,3 млн просмотров" loading="lazy"><i style="left:28%;top:48.7%;width:8.5%;height:2.7%"></i><i style="left:54.7%;top:80.1%;width:10.7%;height:3.4%"></i></span><figcaption>«Демонтаж потолка»: <b>1,3 млн</b> просмотров, 743 подписки</figcaption></figure>
+      <figure><span class="hl"><img src="img/aniima-stat-pochemu-561k.webp" alt="Статистика ролика «Почему одна перегородка стоит 1000 руб…»: 561 тыс. просмотров" loading="lazy"><i style="left:25.5%;top:56.8%;width:10.5%;height:2.9%"></i><i style="left:3.7%;top:92.7%;width:92.5%;height:2.7%"></i></span><figcaption>«Почему одна перегородка стоит 1000 руб…»: <b>561 тыс.</b>, 158 комментариев, 849 действий в профиле</figcaption></figure>
+    </div>
+    <h3 class="cmp-title" style="margin:44px 0 0;font:800 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)">Выводы: что сработало лучше всего</h3>
+    <div class="wins">
+      <div class="goal glass"><h3>«До/после»</h3><p>Сразу видно, как меняется пространство с перегородкой. Самый понятный для клиента формат.</p></div>
+      <div class="goal glass"><h3>Ответы про цену</h3><p>Разговорные ролики, которые отвечают на главный вопрос «сколько стоит». Под ними больше всего заявок.</p></div>
+      <div class="goal glass"><h3>Карусели-разборы</h3><p>«Сколько стоит перегородка?» и подборки реальных проектов: их сохраняют и пересылают.</p></div>
+    </div>
+    <p class="scope-note">Удачные публикации не уходили в архив: я запускала их снова и снова, и они продолжали приносить заявки.</p>
+  </section>
+
+  <section>
+    <div class="kicker">Площадки</div>
+    <h2>Контент каждый день</h2>
+    <div class="plat" style="margin-top:22px">
+      <span title="Instagram"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/instagram.svg)"></i></span>
+      <span title="TikTok"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/tiktok.svg)"></i></span>
+      <span title="YouTube"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/youtube.svg)"></i></span>
+      <span title="ВКонтакте"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/vk.svg)"></i></span>
+      <span title="Facebook"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/facebook.svg)"></i></span>
+      <span title="Telegram"><i style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/telegram.svg)"></i></span>
+    </div>
+    <div class="rhythm">
+      <div class="glass"><b>Ежедневно</b><span>публикации во всех соцсетях</span></div>
+      <div class="glass"><b>Ежедневно</b><span>сторис, в том числе в Telegram</span></div>
+      <div class="glass"><b>Notion</b><span>контент-план со стадиями каждой публикации</span></div>
+    </div>
+    <div class="system glass">
+      <img src="img/notion-aniima.webp" alt="Контент-план ANIIMA в Notion">
+      <div>
+        <span class="hand">вся система в одном месте</span>
+        <p style="margin-top:10px">Темы, рубрики, площадки и стадия каждой публикации. Видно, что готово, что в работе и что выйдет дальше.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Систематизация</div>
+    <h2>База данных проектов</h2>
+    <div class="db">
+      <img src="img/notion-baza-aniima.webp" alt="База проектов ANIIMA в Notion">
+      <img src="img/notion-kartochka-aniima.webp" alt="Карточка проекта с параметрами">
+      <div class="txt glass">
+        <p>Все проекты удобно просматривать и анализировать по параметрам: материал, цвет, размеры, тип крепления, что зонируем. Нужный пример находится за пару секунд.</p>
+        <div>
+          <span class="hand">банк контента на годы вперёд</span>
+          <p style="margin-top:8px">За два года собран банк контента: фото и видео по каждому объекту. Материал можно использовать повторно бесконечное количество раз — для новых роликов, подборок и рекламы.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Что сработало</div>
+    <h2>Лучшие форматы</h2>
+    <div class="tabs" id="tabs">
+      <button class="on" data-i="0">До / после</button>
+      <button data-i="1">Разговорные ролики</button>
+      <button data-i="2">Карусели</button>
+    </div>
+    <div class="style-body">
+      <div class="desc glass">
+        <h3 id="fname"></h3>
+        <p id="fdesc"></p>
+        <ul id="flist"></ul>
+      </div>
+      <div class="fmt-media" id="fmedia"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Пример карусели</div>
+    <h2>«Сколько стоит реечная перегородка?»</h2>
+    <p class="sub">Карусель-разбор из 10 слайдов: отвечает на главный вопрос клиентов, объясняет, из чего складывается цена, и мягко подводит к заявке.</p>
+    <div class="cs">
+      <button class="cs-btn cs-prev" aria-label="Назад">‹</button>
+      <div class="cs-track" id="cs-track">
+        <img src="img/carousels/price-1.webp" alt="Слайд 1 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-2.webp" alt="Слайд 2 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-3.webp" alt="Слайд 3 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-4.webp" alt="Слайд 4 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-5.webp" alt="Слайд 5 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-6.webp" alt="Слайд 6 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-7.webp" alt="Слайд 7 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-8.webp" alt="Слайд 8 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-9.webp" alt="Слайд 9 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+        <img src="img/carousels/price-10.webp" alt="Слайд 10 карусели «Сколько стоит реечная перегородка?»" loading="lazy">
+      </div>
+      <button class="cs-btn cs-next" aria-label="Вперёд">›</button>
+    </div>
+    <div class="cs-count"><span id="cs-cur">1</span> / 10 · <span class="hand">листай →</span></div>
+  </section>
+
+  <section>
+    <div class="kicker">AI</div>
+    <h2>AI-обработка</h2>
+    <div class="ai3">
+      <div class="ai-video glass">
+        <div class="ai-txt"><h3>Видео из фотографии</h3>
+        <p>Видео сделано из фотографии, которую клиент прислал вместе с отзывом. Оживив снимок, я оживила и сам объект: показала готовый проект целиком, хотя видеосъёмки на нём не было.</p><span class="hand">фото из отзыва → живое видео</span></div>
+        <div class="media reel"><video src="video/aniima-ai-1.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="tag">AI-видео из фото</span></div>
+      </div>
+      <div class="ai-clean glass">
+        <h3>Очистка фото</h3>
+        <p>Чаще всего съёмки проходят на этапе ремонта, и навести в кадре полный порядок получается не всегда. AI убирает лишнее: мешки, коробки, материалы, и объект выглядит готовым. Потяните ползунок.</p>
+        <div class="ba-grid">
+          <div class="ba">
+            <div class="layer after"><img src="img/ai/clean-1-after.webp" alt="Фото после AI-очистки"></div>
+            <div class="layer before"><img src="img/ai/clean-1-before.webp" alt="Фото до очистки"></div>
+            <div class="handle"></div><span class="btag l">До</span><span class="btag r">После</span>
+            <input type="range" min="0" max="100" value="50" aria-label="Сравнить фото до и после очистки">
+          </div>
+          <div class="ba">
+            <div class="layer after"><img src="img/ai/clean-2-after.webp" alt="Фото после AI-очистки"></div>
+            <div class="layer before"><img src="img/ai/clean-2-before.webp" alt="Фото до очистки"></div>
+            <div class="handle"></div><span class="btag l">До</span><span class="btag r">После</span>
+            <input type="range" min="0" max="100" value="50" aria-label="Сравнить фото до и после очистки">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Охваты</div>
+    <h2>Рилс, который залетел</h2>
+    <div class="proof">
+      <div class="media reel"><video autoplay muted loop playsinline data-end="14.8"><source src="video/aniima-viral.webm" type="video/webm"><source src="video/aniima-viral.mp4" type="video/mp4"></video><span class="views">👁 <b>1,1 млн</b></span></div>
+      <figure><img src="img/aniima-viral-thumb.webp" alt="Счётчик просмотров рилса: 1,1 млн"><figcaption>счётчик просмотров в Instagram</figcaption></figure>
+      <div class="arrow">
+        <span class="hand">реакция команды</span>
+        <svg viewBox="0 0 120 60"><path d="M6 30 C 40 6, 80 52, 112 28 M 100 20 L 113 28 L 101 38" stroke="var(--acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="rstack">
+        <img class="rshot" src="img/reviews/aniima-zayavki.webp" alt="Отзыв: ничего себе сколько заявок">
+        <img class="rshot" src="img/reviews/aniima-pol-lyama.webp" alt="Отзыв: рилс на пол-ляма залетел">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Доверие</div>
+    <h2>Видео-отзывы клиентов</h2>
+    <p class="sub">Живые истории заказчиков, снятые и смонтированные в рамках проекта. Такие ролики работают на доверие сильнее любой рекламы.</p>
+    <div class="vrev">
+      <div class="media reel"><video controls playsinline preload="metadata" src="video/aniima-otzyv-b.mp4"></video><span class="views">👁 <b>73,3 тыс</b></span></div>
+      <div class="vmid">
+        <span class="hand">реакция команды на этот отзыв ←</span>
+        <img class="rshot" src="img/reviews/aniima-video-otzyv.webp" alt="Отзыв команды о видео-отзыве клиента">
+      </div>
+      <div class="media reel"><video controls playsinline preload="metadata" src="video/aniima-otzyv-a.mp4"></video><span class="views">👁 <b>16,5 тыс</b></span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Таргет</div>
+    <h2>Рекламные креативы</h2>
+    <p class="sub">Короткие ролики для таргетированной рекламы: останавливают внимание в ленте и ведут к заявке.</p>
+    <p class="scope-note">Я отвечаю только за креативы: идея, съёмка и монтаж. Настройку и запуск таргета ведёт специалист клиента.</p>
+    <div class="ads">
+      <div class="media reel"><video src="video/aniima-ad-1.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="tag">Креатив 1</span></div>
+      <div class="media reel"><video src="video/aniima-ad-2.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="tag">Креатив 2</span></div>
+      <div class="media reel"><video src="video/aniima-ad-3.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="tag">Креатив 3</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Отзывы</div>
+    <h2>Что говорит команда</h2>
+    <div class="rwall">
+      <figure class="glass"><img src="img/reviews/aniima-video.webp" alt="Отзыв о ролике"><figcaption>о ролике с объекта</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/aniima-storitell.webp" alt="Отзыв о сторителлинге"><figcaption>о сторителлинге</figcaption></figure>
+      <figure class="glass"><img src="img/reviews/aniima-molodec.webp" alt="Отзыв о работе"><figcaption>о работе</figcaption></figure>
+    </div>
+  </section>
+
+
+  <div class="cta-block glass">
+    <div>
+      <h2>Хотите так же?</h2>
+      <p>Расскажите о своём проекте: разберём задачу и предложу, с чего начать.</p>
+    </div>
+    <div class="btns"><a class="btn p" href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn s" href="services.html">Все услуги</a></div>
+  </div>
+
+  <a class="next" href="case-zeus-auto.html">
+    <span class="lbl kicker">Следующий кейс →</span>
+    <div class="ghost">ZEUS AUTO</div>
+  </a>
+
+  <footer><span>© Юлия · контент-маркетолог · Минск</span><a href="https://t.me/lisishka_lis" target="_blank" rel="noopener">Telegram @lisishka_lis</a></footer>
+</main>
+
+<script>
+  // YouTube: с локального файла плеер не встраивается (ошибка 153), поэтому открываем ролик на YouTube
+  if (location.protocol === 'file:') document.querySelectorAll('.yt[data-id]').forEach(el => el.addEventListener('click', e => {
+    e.stopImmediatePropagation(); window.open('https://www.youtube.com/watch?v=' + el.dataset.id, '_blank');
+  }, true));
+  // форматы: переключатель «до/после», разговорные, карусели
+  const ph = c => '<div class="media" style="background:linear-gradient(170deg,' + c + ',#151817)"><span class="play"></span></div>';
+  const formats = [
+    {name:'До / после', desc:'Самый наглядный формат: за несколько секунд видно, как перегородка преображает пространство. Клиент сразу представляет такой результат в своём интерьере.',
+     list:['От 100 тыс до 3 млн просмотров','Понятен без слов','Показывает качество работы'],
+     media:'<div class="media"><video src="video/aniima-ba-1.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>2,1 млн</b></span></div><div class="media"><video src="video/aniima-ba-2.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>1,7 млн</b></span></div><div class="media"><video src="video/aniima-ba-3.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>959 тыс</b></span></div>', cls:''},
+    {name:'Разговорные ролики', desc:'Экспертные ролики о зонировании: зачем нужна перегородка, когда она уместна и как её выбрать. Сценарии написаны в продающем стиле: цепляющий хук в первые секунды и сюжет, который заставляет задуматься о своём пространстве.',
+     list:['До 2 млн просмотров','Работают на доверие к бренду','Актуализируют потребность','Закрывают возражения','Подогревают к покупке'],
+     media:'<div class="media"><video src="video/aniima-talk-3.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>2 млн</b></span></div><div class="media"><video src="video/aniima-talk-1.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>1,2 млн</b></span></div>' + '<div class="media"><video src="video/aniima-talk-2.mp4" autoplay muted loop playsinline controls preload="metadata"></video><span class="views">👁 <b>561 тыс</b></span></div>', cls:''},
+    {name:'Карусели', desc:'Листаемые подборки реализованных проектов и экспертные материалы о выборе перегородок в едином стиле бренда. Именно карусель стала лучшей публикацией проекта.',
+     list:['Лучшая публикация — 4,3 млн просмотров','Вдохновляют идеями для интерьера','Помогают выбрать материал и цвет'],
+     media:'<div class="media"><img src="img/carousels/aniima-car-1.webp" alt="Карусель ANIIMA: 4,3 млн просмотров"></div><div class="media"><img src="img/carousels/aniima-car-2.webp" alt="Карусель ANIIMA: 408 тыс просмотров"></div><div class="media"><img src="img/carousels/aniima-car-3.webp" alt="Карусель ANIIMA: 104 тыс просмотров"></div>', cls:'car'}
+  ];
+  const tabs = document.querySelectorAll('#tabs button'), fm = document.getElementById('fmedia');
+  function loopFix(root) {
+    root.querySelectorAll('video[data-end]').forEach(v => v.addEventListener('timeupdate', () => {
+      if (v.currentTime > +v.dataset.end) v.currentTime = 0;
+    }));
+  }
+  function pick(i) {
+    const f = formats[i];
+    tabs.forEach(b => b.classList.toggle('on', +b.dataset.i === i));
+    document.getElementById('fname').textContent = f.name;
+    document.getElementById('fdesc').textContent = f.desc;
+    document.getElementById('flist').innerHTML = f.list.map(x => '<li>' + x + '</li>').join('');
+    fm.className = 'fmt-media ' + f.cls;
+    fm.innerHTML = f.media;
+    loopFix(fm);
+  }
+  tabs.forEach(b => b.onclick = () => pick(+b.dataset.i));
+  pick(0);
+  loopFix(document.querySelector('.proof'));
+
+  // ползунок до/после
+  document.querySelectorAll('.ba input').forEach(inp => {
+    inp.oninput = () => inp.parentElement.style.setProperty('--p', inp.value + '%');
+  });
+
+  // карусель: стрелки листают по одному слайду, счётчик следит за прокруткой
+  const cs = document.getElementById('cs-track');
+  const step = () => cs.querySelector('img').getBoundingClientRect().width + 14;
+  document.querySelector('.cs-btn.cs-prev').onclick = () => cs.scrollBy({ left: -step() });
+  document.querySelector('.cs-btn.cs-next').onclick = () => cs.scrollBy({ left: step() });
+  cs.addEventListener('scroll', () => {
+    const end = cs.scrollLeft + cs.clientWidth >= cs.scrollWidth - 4;
+    document.getElementById('cs-cur').textContent = end ? 10 : Math.min(10, Math.round(cs.scrollLeft / step()) + 1);
+  });
+
+  // YouTube: вместо тяжёлого плеера показываем обложку, плеер подгружаем по клику
+  document.querySelectorAll('.yt').forEach(el => el.addEventListener('click', () => {
+    el.innerHTML = '<iframe src="https://www.youtube.com/embed/' + el.dataset.id + '?autoplay=1&rel=0&playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }, { once: true }));
+</script>
+<script src="marks.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
